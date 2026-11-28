@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T19:12:28.285Z",
+ "generatedAt": "2026-11-28T19:14:26.940Z",
  "sources": {
   "siol": [
    {
@@ -249,7 +249,7 @@
     "date": 1795888320000
    },
    {
-    "title": "Najbojši Slovenec tokrat na 18. mestu, slavil 20-letni Avstrijec",
+    "title": "Najboljši Slovenec tokrat na 18. mestu, slavil 20-letni Avstrijec",
     "link": "https://www.zurnal24.si/sport/zimski-sporti/najbojsi-slovenec-na-18-mestu-468926",
     "image": "https://www.zurnal24.si/media/img/5b/56/abb67d6639d3a08af45b.jpeg",
     "date": 1795885920000
@@ -975,6 +975,13 @@
   ],
   "krone": [
    {
+    "title": "2. Liga – 14. Runde - BW Linz setzt Siegeslauf mit 2:1 gegen Sturm fort",
+    "link": "https://www.krone.at/4394334",
+    "image": "https://imgl.krone.at/scaled/4394571/vb0352b/full.jpg",
+    "date": 1795893201000,
+    "titleSl": "2. liga – 14. Krog – BW Linz nadaljuje zmagovalni niz z zmago 2 : 1 proti Sturmu"
+   },
+   {
     "title": "EHC Black Wings Linz - 16-mal 1:0 geführt und danach 16-mal gewonnen!",
     "link": "https://www.krone.at/4394504",
     "image": "https://imgl.krone.at/scaled/4394505/vf0bce4/full.jpg",
@@ -1050,13 +1057,6 @@
     "image": "https://imgl.krone.at/scaled/4394530/v84366d/full.jpg",
     "date": 1795892148000,
     "titleSl": "V prestižni četrti – vlomilci z avtomobilom drvijo v luksuzno trgovino"
-   },
-   {
-    "title": "Rodel-Weltcup - Siege für Nico Gleirscher und Egle/Kipp zum Start!",
-    "link": "https://www.krone.at/4393812",
-    "image": "https://imgl.krone.at/scaled/4393814/v795f6b/full.jpg",
-    "date": 1795891935000,
-    "titleSl": "Svetovni pokal v sankanju – zmage za Nica Gleirscherja in Egle/Kipp na začetku!"
    }
   ],
   "rainews": [
@@ -1320,31 +1320,27 @@
  },
  "sourceStatus": {
   "24ur": {
-   "checkedAt": "2026-11-28T19:12:21.956Z",
-   "success": true
-  },
-  "siol": {
-   "checkedAt": "2026-11-28T19:12:22.520Z",
+   "checkedAt": "2026-11-28T19:14:22.200Z",
    "success": true
   },
   "rtvslo": {
-   "checkedAt": "2026-11-28T19:12:22.740Z",
-   "success": true
-  },
-  "hop": {
-   "checkedAt": "2026-11-28T19:12:23.469Z",
+   "checkedAt": "2026-11-28T19:14:23.004Z",
    "success": true
   },
   "zurnal": {
-   "checkedAt": "2026-11-28T19:12:23.948Z",
+   "checkedAt": "2026-11-28T19:14:23.064Z",
+   "success": true
+  },
+  "siol": {
+   "checkedAt": "2026-11-28T19:14:23.625Z",
+   "success": true
+  },
+  "hop": {
+   "checkedAt": "2026-11-28T19:14:23.706Z",
    "success": true
   },
   "aljazeera": {
-   "checkedAt": "2026-11-28T19:12:24.208Z",
-   "success": true
-  },
-  "bbc": {
-   "checkedAt": "2026-11-28T19:12:24.209Z",
+   "checkedAt": "2026-11-28T19:14:23.992Z",
    "success": true
   },
   "guardian": {
@@ -1352,35 +1348,39 @@
    "success": false
   },
   "nyt": {
-   "checkedAt": "2026-11-28T19:12:24.356Z",
+   "checkedAt": "2026-11-28T19:14:24.061Z",
+   "success": true
+  },
+  "bbc": {
+   "checkedAt": "2026-11-28T19:14:24.116Z",
    "success": true
   },
   "reuters": {
-   "checkedAt": "2026-11-28T19:12:24.612Z",
-   "success": true
-  },
-  "spiegel": {
-   "checkedAt": "2026-11-28T19:12:25.290Z",
+   "checkedAt": "2026-11-28T19:14:24.438Z",
    "success": true
   },
   "bild": {
-   "checkedAt": "2026-11-28T19:12:25.304Z",
+   "checkedAt": "2026-11-28T19:14:24.843Z",
    "success": true
   },
   "lemonde": {
-   "checkedAt": "2026-11-28T19:12:25.722Z",
+   "checkedAt": "2026-11-28T19:14:24.874Z",
+   "success": true
+  },
+  "spiegel": {
+   "checkedAt": "2026-11-28T19:14:24.956Z",
    "success": true
   },
   "rainews": {
-   "checkedAt": "2026-11-28T19:12:25.838Z",
+   "checkedAt": "2026-11-28T19:14:24.989Z",
    "success": true
   },
   "krone": {
-   "checkedAt": "2026-11-28T19:12:28.069Z",
+   "checkedAt": "2026-11-28T19:14:26.832Z",
    "success": true
   },
   "elpais": {
-   "checkedAt": "2026-11-28T19:12:28.284Z",
+   "checkedAt": "2026-11-28T19:14:26.939Z",
    "success": true
   }
  },
