@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T11:34:28.140Z",
+ "generatedAt": "2026-11-28T11:36:29.015Z",
  "sources": {
   "siol": [
    {
@@ -545,11 +545,11 @@
   ],
   "bbc": [
    {
-    "title": "Ten students killed and over 100 injured in explosion in Afghanistan, official says",
+    "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
     "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bd9/live/19b5f490-eb1d-11f1-8743-3f686b14075c.jpg",
     "date": 1795864717000,
-    "titleSl": "Po besedah uradnika je bilo v eksploziji v Afganistanu ubitih deset študentov, več kot 100 pa jih je bilo ranjenih"
+    "titleSl": "Po besedah uradnika je v eksploziji v Afganistanu umrlo 10 študentov, več kot 100 pa jih je bilo ranjenih"
    },
    {
     "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
@@ -889,6 +889,13 @@
   ],
   "bild": [
    {
+    "title": "Alle Mitarbeiter gekündigt - Deutscher Fahrrad-Zulieferer macht dicht",
+    "link": "https://www.bild.de/regional/bayern/deutscher-fahrrad-zulieferer-macht-dicht-alle-mitarbeiter-gekuendigt-6b0950cd09772de37185123b",
+    "image": "https://images.bild.de/6b0950cd09772de37185123b/8fa5b97188a836e780b5006908afd719,16b66ee7?w=1280",
+    "date": 1795865555000,
+    "titleSl": "Vsi zaposleni so bili odpuščeni – nemški dobavitelj koles zapira svoja vrata"
+   },
+   {
     "title": "Nach Stegemann-Aus - DAS sagt Schröder zu einer Boss-Beförderung",
     "link": "https://www.bild.de/sport/fussball/borussia-moenchengladbach-das-sagt-schroeder-zu-einer-boss-befoerderung-6b0ab4247df78695bac96a23",
     "image": "https://images.bild.de/6b0ab4247df78695bac96a23/cfca90fa2d6d6bcb7085e2341eff3d53,ec2d236?w=1280",
@@ -964,13 +971,6 @@
     "image": "https://images.bild.de/6b0804ce0307d967a6b52bc3/9e5359e80cd99ff89606da9371bedfcb,91ea6efb?w=1280",
     "date": 1795861788000,
     "titleSl": "Konflikt s predsednikom zveze – prepir zaradi reforme! Ledena doba med FC Bayernom in Kernom"
-   },
-   {
-    "title": "Zum direkten Konkurrenten - Krasser Boss-Wechsel im deutschen Eishockey",
-    "link": "https://www.bild.de/sport/mehr-sport/eishockey-zwischen-dresden-und-kassel-krasser-boss-wechsel-in-del2-6b097bb098adb43a8b3686ea",
-    "image": "https://images.bild.de/6b097bb098adb43a8b3686ea/19270ae0d37425e7e17dc5275da9011b,3d271b1a?w=1280",
-    "date": 1795861726000,
-    "titleSl": "K neposrednemu tekmecu – Velika menjava trenerja v nemškem hokeju na ledu"
    }
   ],
   "krone": [
@@ -1235,7 +1235,7 @@
     "title": "España - Reino Unido en directo, el partido de la Copa Davis en vivo | Comienza el primer partido entre Jódar y Norrie",
     "link": "https://elpais.com/deportes/2026-11-28/espana-reino-unido-en-directo-el-partido-de-la-copa-davis-en-vivo.html",
     "image": "https://imagenes.elpais.com/resizer/v2/ERUQRLFCHZOVTN2QRSE7PUGDZU.jpg?auth=60a68ec35f9132c900d9836c2812f297aff0ac358dbc27ad816e82dfe4d73b57",
-    "date": 1795865364000,
+    "date": 1795865705000,
     "titleSl": "Španija – Združeno kraljestvo v živo, tekma Davisovega pokala v živo | Začenja se prva tekma med Jódarjem in Norriejem"
    },
    {
@@ -1319,31 +1319,27 @@
  },
  "sourceStatus": {
   "24ur": {
-   "checkedAt": "2026-11-28T11:34:23.365Z",
-   "success": true
-  },
-  "siol": {
-   "checkedAt": "2026-11-28T11:34:24.022Z",
+   "checkedAt": "2026-11-28T11:36:22.856Z",
    "success": true
   },
   "rtvslo": {
-   "checkedAt": "2026-11-28T11:34:24.135Z",
+   "checkedAt": "2026-11-28T11:36:23.581Z",
    "success": true
   },
   "zurnal": {
-   "checkedAt": "2026-11-28T11:34:24.214Z",
+   "checkedAt": "2026-11-28T11:36:23.719Z",
+   "success": true
+  },
+  "siol": {
+   "checkedAt": "2026-11-28T11:36:23.997Z",
    "success": true
   },
   "hop": {
-   "checkedAt": "2026-11-28T11:34:24.947Z",
+   "checkedAt": "2026-11-28T11:36:24.369Z",
    "success": true
   },
   "nyt": {
-   "checkedAt": "2026-11-28T11:34:25.112Z",
-   "success": true
-  },
-  "bbc": {
-   "checkedAt": "2026-11-28T11:34:25.234Z",
+   "checkedAt": "2026-11-28T11:36:24.544Z",
    "success": true
   },
   "guardian": {
@@ -1351,35 +1347,39 @@
    "success": false
   },
   "aljazeera": {
-   "checkedAt": "2026-11-28T11:34:25.329Z",
+   "checkedAt": "2026-11-28T11:36:24.618Z",
    "success": true
   },
   "reuters": {
-   "checkedAt": "2026-11-28T11:34:25.675Z",
+   "checkedAt": "2026-11-28T11:36:25.074Z",
    "success": true
   },
-  "bild": {
-   "checkedAt": "2026-11-28T11:34:27.775Z",
-   "success": true
-  },
-  "lemonde": {
-   "checkedAt": "2026-11-28T11:34:27.806Z",
-   "success": true
-  },
-  "krone": {
-   "checkedAt": "2026-11-28T11:34:27.920Z",
+  "bbc": {
+   "checkedAt": "2026-11-28T11:36:26.744Z",
    "success": true
   },
   "spiegel": {
-   "checkedAt": "2026-11-28T11:34:27.960Z",
+   "checkedAt": "2026-11-28T11:36:27.157Z",
+   "success": true
+  },
+  "krone": {
+   "checkedAt": "2026-11-28T11:36:27.262Z",
    "success": true
   },
   "rainews": {
-   "checkedAt": "2026-11-28T11:34:28.042Z",
+   "checkedAt": "2026-11-28T11:36:27.558Z",
+   "success": true
+  },
+  "bild": {
+   "checkedAt": "2026-11-28T11:36:28.424Z",
+   "success": true
+  },
+  "lemonde": {
+   "checkedAt": "2026-11-28T11:36:28.919Z",
    "success": true
   },
   "elpais": {
-   "checkedAt": "2026-11-28T11:34:28.140Z",
+   "checkedAt": "2026-11-28T11:36:29.014Z",
    "success": true
   }
  },
