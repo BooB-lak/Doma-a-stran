@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T13:42:30.215Z",
+ "generatedAt": "2026-11-28T13:44:30.691Z",
  "sources": {
   "siol": [
    {
@@ -39,7 +39,7 @@
     "date": 1795866480000
    },
    {
-    "title": "Bezzecchi pred Marquezom do najboljšega startnega položaja na VN Valencie",
+    "title": "Marc Marquez na zadnji dirki kariere z drugega mesta",
     "link": "https://siol.net/sportal/avtomotosport/bezzecchi-pred-marquezom-do-najboljsega-startnega-polozaja-na-vn-valencie-707428",
     "image": "https://siol.net/media/img/ed/62/47f58c285ad7bc4ec74b.jpeg",
     "date": 1795866000000
@@ -803,6 +803,13 @@
   ],
   "spiegel": [
    {
+    "title": "Israel: Zwei Mitarbeiter von Ärzte ohne Grenzen im Gazastreifen getötet",
+    "link": "https://www.spiegel.de/ausland/israel-zwei-mitarbeiter-von-aerzte-ohne-grenzen-im-gazastreifen-getoetet-a-b7f92961-db16-4829-947d-77893f9d6ca5#ref=rss",
+    "image": "https://cdn.prod.www.spiegel.de/images/7cb16c09-8448-4434-91ee-c68a698ac801_w520_r2.08_fpx29.99_fpy44.99.jpg",
+    "date": 1795873140000,
+    "titleSl": "Izrael: V Gazi sta bila ubita dva sodelavca organizacije Zdravniki brez meja"
+   },
+   {
     "title": "»GTA 6« im Test: An der erzählerisch interessantesten Stelle verlässt das Spiel der Mut",
     "link": "https://www.spiegel.de/netzwelt/games/gta-6-im-test-an-der-erzaehlerisch-interessantesten-stelle-verlaesst-das-spiel-der-mut-a-a12e639b-dfe0-4a40-9c1b-23be246b4261#ref=rss",
     "image": "https://cdn.prod.www.spiegel.de/images/08ce673c-ee30-4168-9916-7e6dfcec14f9_w520_r2.08_fpx58.49_fpy50.jpg",
@@ -878,13 +885,6 @@
     "image": "https://cdn.prod.www.spiegel.de/images/455b2521-202a-4137-ae28-1bc0216a9cf9_w520_r2.08_fpx77_fpy18.jpg",
     "date": 1795863240000,
     "titleSl": "Afganistan: Več mrtvih v eksploziji v bližini šole"
-   },
-   {
-    "title": "Stuttgart: Mann mit zwei Beilen auf Weihnachtsmarkt festgenommen",
-    "link": "https://www.spiegel.de/panorama/justiz/stuttgart-mann-mit-zwei-beilen-auf-weihnachtsmarkt-festgenommen-a-df9b8b6e-3b1a-4d9e-8821-8749e02664f8#ref=rss",
-    "image": "https://cdn.prod.www.spiegel.de/images/033a10c8-adec-4f6f-a6e5-247610776161_w520_r2.08_fpx36.64_fpy49.99.jpg",
-    "date": 1795863060000,
-    "titleSl": "Stuttgart: Moški z dvema sekirama prijet na božičnem sejmu"
    }
   ],
   "bild": [
@@ -1246,11 +1246,11 @@
     "titleSl": "Španija – Združeno kraljestvo v živo, polfinale Davisovega pokala v živo | Začenja se druga tekma med Alcarazom in Feryjem"
    },
    {
-    "title": "Flick no cambia de idioma: “No bebo cerveza, así que hablar en español no es ninguna opción”",
+    "title": "Flick no cambia de idioma: “No bebo cerveza, así que no es ninguna opción”",
     "link": "https://elpais.com/deportes/futbol/2026-11-28/flick-no-cambia-de-idioma-no-bebo-cerveza-asi-que-no-es-ninguna-opcion.html",
     "image": "https://imagenes.elpais.com/resizer/v2/S46ZGDUK2JMUHJXSYMVIVHENLQ.jpg?auth=2ed0711b6e2b5bdf97e643f8a31b30d757007f590d57cfb3cae3789eb5a20bd0",
     "date": 1795870822000,
-    "titleSl": "Flick ne spremeni jezika: »Ne pijem piva, zato govoriti v španščini ni možnost.«"
+    "titleSl": "Flick ne spremeni jezika: »No bebo cerveza, así que no es ninguna opción.«"
    },
    {
     "title": "El Gobierno de Murcia tratará de frenar el traslado del petrolero hundido en Ibiza en los tribunales",
@@ -1319,31 +1319,23 @@
  },
  "sourceStatus": {
   "24ur": {
-   "checkedAt": "2026-11-28T13:42:23.501Z",
+   "checkedAt": "2026-11-28T13:44:25.028Z",
    "success": true
   },
   "rtvslo": {
-   "checkedAt": "2026-11-28T13:42:24.285Z",
-   "success": true
-  },
-  "siol": {
-   "checkedAt": "2026-11-28T13:42:24.310Z",
+   "checkedAt": "2026-11-28T13:44:25.893Z",
    "success": true
   },
   "zurnal": {
-   "checkedAt": "2026-11-28T13:42:24.487Z",
+   "checkedAt": "2026-11-28T13:44:26.342Z",
+   "success": true
+  },
+  "siol": {
+   "checkedAt": "2026-11-28T13:44:26.349Z",
    "success": true
   },
   "hop": {
-   "checkedAt": "2026-11-28T13:42:25.044Z",
-   "success": true
-  },
-  "nyt": {
-   "checkedAt": "2026-11-28T13:42:25.352Z",
-   "success": true
-  },
-  "aljazeera": {
-   "checkedAt": "2026-11-28T13:42:25.477Z",
+   "checkedAt": "2026-11-28T13:44:26.743Z",
    "success": true
   },
   "guardian": {
@@ -1351,35 +1343,43 @@
    "success": false
   },
   "bbc": {
-   "checkedAt": "2026-11-28T13:42:25.687Z",
+   "checkedAt": "2026-11-28T13:44:26.967Z",
+   "success": true
+  },
+  "nyt": {
+   "checkedAt": "2026-11-28T13:44:26.983Z",
+   "success": true
+  },
+  "aljazeera": {
+   "checkedAt": "2026-11-28T13:44:27.080Z",
    "success": true
   },
   "reuters": {
-   "checkedAt": "2026-11-28T13:42:25.704Z",
-   "success": true
-  },
-  "spiegel": {
-   "checkedAt": "2026-11-28T13:42:26.201Z",
+   "checkedAt": "2026-11-28T13:44:27.104Z",
    "success": true
   },
   "rainews": {
-   "checkedAt": "2026-11-28T13:42:26.943Z",
-   "success": true
-  },
-  "lemonde": {
-   "checkedAt": "2026-11-28T13:42:28.413Z",
+   "checkedAt": "2026-11-28T13:44:27.656Z",
    "success": true
   },
   "bild": {
-   "checkedAt": "2026-11-28T13:42:28.426Z",
+   "checkedAt": "2026-11-28T13:44:27.791Z",
    "success": true
   },
   "krone": {
-   "checkedAt": "2026-11-28T13:42:28.590Z",
+   "checkedAt": "2026-11-28T13:44:28.650Z",
+   "success": true
+  },
+  "lemonde": {
+   "checkedAt": "2026-11-28T13:44:29.211Z",
+   "success": true
+  },
+  "spiegel": {
+   "checkedAt": "2026-11-28T13:44:29.467Z",
    "success": true
   },
   "elpais": {
-   "checkedAt": "2026-11-28T13:42:30.214Z",
+   "checkedAt": "2026-11-28T13:44:30.690Z",
    "success": true
   }
  },
