@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T22:22:32.464Z",
+ "generatedAt": "2026-11-28T22:24:29.918Z",
  "sources": {
   "siol": [
    {
@@ -80,7 +80,7 @@
     "title": "Spektakel v Mariboru, kjer okrvavljeni Januzaj tre Pešuta",
     "link": "https://www.24ur.com/sport/borilni-sporti/borilni-spektakel-rzf-v-mariboru-pred-vrati-kar-tri-sampionske-borbe.html",
     "image": "https://images.24ur.com/media/images/213xX/Nov2026/9109de606c2211b2c2cb_63683701.jpg?v=6602&fop=fp:0.48:0.14",
-    "date": 1795903761000
+    "date": 1795904574000
    },
    {
     "title": "S kom na Otoku sodelovati in kam vlagati?",
@@ -545,6 +545,13 @@
   ],
   "bbc": [
    {
+    "title": "Man arrested on suspicion of murdering girl, 16",
+    "link": "https://www.bbc.co.uk/news/articles/ckq5vj3ldpx5o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db85/live/b59b2590-eb79-11f1-8df9-1965ceff12d4.jpg",
+    "date": 1795904628000,
+    "titleSl": "Moški aretiran zaradi suma umora 16-letne deklice"
+   },
+   {
     "title": "'No present quite like a book,' says Queen Camilla in open letter to nation",
     "link": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffe0/live/38201be0-eb77-11f1-8286-4ffb05aaf6ea.jpg",
@@ -620,13 +627,6 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/335a/live/c5e0aaf0-eb5c-11f1-9cf7-135cfa88f02c.jpg",
     "date": 1795894619000,
     "titleSl": "Obramba, primerna za izpad – za Pochettina ni medenih tednov pri Man Utdju"
-   },
-   {
-    "title": "More than 50 Labour MPs and peers call for new assisted dying legislation",
-    "link": "https://www.bbc.co.uk/news/articles/cqrkgjze48p2o?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2233/live/5130ff80-eb51-11f1-9cf7-135cfa88f02c.jpg",
-    "date": 1795894382000,
-    "titleSl": "Več kot 50 poslancev in članov lordske zbornice iz vrst laburistov poziva k sprejetju nove zakonodaje o evtanaziji"
    }
   ],
   "aljazeera": [
@@ -975,6 +975,13 @@
   ],
   "krone": [
    {
+    "title": "Aus und vorbei - Union Berlin trennt sich von Trainer Lustrinelli!",
+    "link": "https://www.krone.at/4394748",
+    "image": "https://imgl.krone.at/scaled/4394749/vefd706/full.jpg",
+    "date": 1795904574000,
+    "titleSl": "Konec je – Union Berlin se je razšel s trenerjem Lustrinellijem!"
+   },
+   {
     "title": "Ringer-Bundesliga - Walser Titelchancen nach Aufholjagd noch intakt",
     "link": "https://www.krone.at/4394678",
     "image": "https://imgl.krone.at/scaled/4394761/vc53bf0/full.jpg",
@@ -987,13 +994,6 @@
     "image": "https://imgl.krone.at/scaled/4394755/vef1568/full.jpg",
     "date": 1795904216000,
     "titleSl": "Končnica MLS – Tirolski nogometaš je premagal Lewandowskega in sanja o naslovu"
-   },
-   {
-    "title": "Aus und vorbei - Union Berlin trennt sich von Trainer Lustrinelli!",
-    "link": "https://www.krone.at/4394748",
-    "image": "https://imgl.krone.at/scaled/4394749/vefd706/full.jpg",
-    "date": 1795903931000,
-    "titleSl": "Konec je – Union Berlin se je razšel s trenerjem Lustrinellijem!"
    },
    {
     "title": "Nach Mega-Serie - Real Madrid kassiert Heimpleite und Ausschluss",
@@ -1319,67 +1319,67 @@
  },
  "sourceStatus": {
   "24ur": {
-   "checkedAt": "2026-11-28T22:22:26.198Z",
-   "success": true
-  },
-  "siol": {
-   "checkedAt": "2026-11-28T22:22:26.815Z",
+   "checkedAt": "2026-11-28T22:24:23.571Z",
    "success": true
   },
   "rtvslo": {
-   "checkedAt": "2026-11-28T22:22:26.954Z",
+   "checkedAt": "2026-11-28T22:24:24.664Z",
    "success": true
   },
   "zurnal": {
-   "checkedAt": "2026-11-28T22:22:27.133Z",
+   "checkedAt": "2026-11-28T22:24:24.684Z",
+   "success": true
+  },
+  "siol": {
+   "checkedAt": "2026-11-28T22:24:24.779Z",
    "success": true
   },
   "hop": {
-   "checkedAt": "2026-11-28T22:22:27.855Z",
-   "success": true
-  },
-  "bbc": {
-   "checkedAt": "2026-11-28T22:22:28.349Z",
-   "success": true
-  },
-  "aljazeera": {
-   "checkedAt": "2026-11-28T22:22:28.365Z",
+   "checkedAt": "2026-11-28T22:24:25.250Z",
    "success": true
   },
   "guardian": {
    "checkedAt": "2026-11-23T16:48:27.351Z",
    "success": false
   },
+  "aljazeera": {
+   "checkedAt": "2026-11-28T22:24:25.567Z",
+   "success": true
+  },
   "nyt": {
-   "checkedAt": "2026-11-28T22:22:28.574Z",
+   "checkedAt": "2026-11-28T22:24:25.606Z",
    "success": true
   },
   "reuters": {
-   "checkedAt": "2026-11-28T22:22:28.671Z",
+   "checkedAt": "2026-11-28T22:24:25.927Z",
+   "success": true
+  },
+  "bbc": {
+   "checkedAt": "2026-11-28T22:24:27.434Z",
    "success": true
   },
   "spiegel": {
-   "checkedAt": "2026-11-28T22:22:29.456Z",
+   "checkedAt": "2026-11-28T22:24:27.907Z",
    "success": true
   },
   "bild": {
-   "checkedAt": "2026-11-28T22:22:29.614Z",
+   "checkedAt": "2026-11-28T22:24:27.990Z",
    "success": true
   },
   "lemonde": {
-   "checkedAt": "2026-11-28T22:22:29.908Z",
+   "checkedAt": "2026-11-28T22:24:28.247Z",
    "success": true
   },
   "rainews": {
-   "checkedAt": "2026-11-28T22:22:30.052Z",
+   "checkedAt": "2026-11-28T22:24:28.392Z",
    "success": true
   },
   "krone": {
-   "checkedAt": "2026-11-28T22:22:30.240Z",
+   "checkedAt": "2026-11-28T22:24:28.548Z",
    "success": true
   },
   "elpais": {
-   "checkedAt": "2026-11-28T22:22:32.463Z",
+   "checkedAt": "2026-11-28T22:24:29.917Z",
    "success": true
   }
  },
