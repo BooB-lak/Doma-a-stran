@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T23:42:30.622Z",
+ "generatedAt": "2026-11-28T23:44:34.784Z",
  "sources": {
   "siol": [
    {
@@ -634,7 +634,8 @@
     "title": "Neo-Nazi organisation marches through Sweden’s capital",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/neo-nazi-organisation-marches-through-swedens-capital?traffic_source=rss",
     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-23.25.30-1795908925.png?resize=1200%2C675",
-    "date": 1795909031000
+    "date": 1795909031000,
+    "titleSl": "Neonacistična organizacija je organizirala pohod skozi švedsko prestolnico"
    },
    {
     "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
@@ -1060,11 +1061,25 @@
   ],
   "rainews": [
    {
+    "title": "Le previsioni del tempo per domenica 29 novembre",
+    "link": "https://www.rainews.it/video/2026/11/le-previsioni-del-tempo-per-domenica-29-novembre-f9bba071-aaa2-4646-8989-a075119fcfaf.html",
+    "image": "https://www.rainews.it/dl/img/2024/12/06/1733462386435_meteo.PNG",
+    "date": 1795909320000,
+    "titleSl": "Vremenska napoved za nedeljo, 29. novembra"
+   },
+   {
     "title": "Serie A Inter-Genoa 4-0: i nerazzurri mantengono il contatto con la vetta",
     "link": "https://www.rainews.it/maratona/2026/11/calcio-serie-a-giornata-13-venezia-bologna-frosinone-parma-torino-lazio-inter-genoa-risultati-cronaca-aggiornamenti-diretta-highlights-sintesi-video-794e1bff-d60d-4aea-881e-b5d32cd338f8.html",
     "image": "https://www.rainews.it/dl/img/2026/11/28/1795898619672_large.jpg",
     "date": 1795909020000,
     "titleSl": "Serie A Inter – Genoa 4:0: »Nerazzurri« ohranjajo stik z vrhom"
+   },
+   {
+    "title": "Taiwan, svolta alle elezioni locali: il partito del presidente Lai raddoppia i seggi",
+    "link": "https://www.rainews.it/articoli/2026/11/taiwan-svolta-alle-elezioni-locali-il-partito-del-presidente-lai-raddoppia-i-seggi-bf3e72f6-0684-44f7-805d-8921fc44f743.html",
+    "image": "https://www.rainews.it/dl/img/2024/05/20/1716187207660_AP.jpg",
+    "date": 1795908780000,
+    "titleSl": "Tajvan, preobrat na lokalnih volitvah: stranka predsednika Laija je podvojila število sedežev"
    },
    {
     "title": "Frosinone-Parma 3-0, la sintesi della partita",
@@ -1128,20 +1143,6 @@
     "image": "https://www.rainews.it/dl/img/2026/11/28/1795885428249_WhatsApp_Image__at_...jpeg",
     "date": 1795903140000,
     "titleSl": "Nasilje nad ženskami, množica ljudi na shodu v Rimu: »Zahtevamo prihodnost«"
-   },
-   {
-    "title": "TG2 Post del 28/11/2026",
-    "link": "https://www.rainews.it/rubriche/tg2post/video/2026/11/TG2-Post-del-28112026-f104f378-53d7-46fe-ab13-b7279f69863b.html",
-    "image": "https://www.rainews.it/dl/img/2025/11/05/1762341808483_Tg2_Post_2048x1152.jpg",
-    "date": 1795901251000,
-    "titleSl": "TG2 Objava z dne 28. 11. 2026"
-   },
-   {
-    "title": "Due passi nel corridoio Suwalki, arteria fragile tra Russia e Nato",
-    "link": "https://www.rainews.it/video/2026/11/due-passi-nel-corridoio-di-suwalki-arteria-fragile-tra-russia-e-nato-reportage-macerollo-450fcc07-4ae5-4539-ab82-7f85ee4cb977.html",
-    "image": "https://www.rainews.it/dl/img/2026/11/28/1795900830283_ranframe.jpeg",
-    "date": 1795900680000,
-    "titleSl": "Dva koraka po Suvalškem koridorju, občutljivi povezavi med Rusijo in Natom"
    }
   ],
   "lemonde": [
@@ -1318,23 +1319,27 @@
  },
  "sourceStatus": {
   "24ur": {
-   "checkedAt": "2026-11-28T23:42:24.312Z",
+   "checkedAt": "2026-11-28T23:44:25.306Z",
    "success": true
   },
   "siol": {
-   "checkedAt": "2026-11-28T23:42:25.091Z",
+   "checkedAt": "2026-11-28T23:44:26.083Z",
    "success": true
   },
   "rtvslo": {
-   "checkedAt": "2026-11-28T23:42:25.611Z",
-   "success": true
-  },
-  "hop": {
-   "checkedAt": "2026-11-28T23:42:25.928Z",
+   "checkedAt": "2026-11-28T23:44:26.375Z",
    "success": true
   },
   "zurnal": {
-   "checkedAt": "2026-11-28T23:42:26.204Z",
+   "checkedAt": "2026-11-28T23:44:26.481Z",
+   "success": true
+  },
+  "hop": {
+   "checkedAt": "2026-11-28T23:44:26.980Z",
+   "success": true
+  },
+  "bbc": {
+   "checkedAt": "2026-11-28T23:44:27.484Z",
    "success": true
   },
   "guardian": {
@@ -1342,43 +1347,39 @@
    "success": false
   },
   "nyt": {
-   "checkedAt": "2026-11-28T23:42:26.632Z",
-   "success": true
-  },
-  "bbc": {
-   "checkedAt": "2026-11-28T23:42:26.645Z",
+   "checkedAt": "2026-11-28T23:44:27.697Z",
    "success": true
   },
   "reuters": {
-   "checkedAt": "2026-11-28T23:42:26.760Z",
+   "checkedAt": "2026-11-28T23:44:27.723Z",
    "success": true
   },
   "aljazeera": {
-   "checkedAt": "2026-11-28T23:42:27.956Z",
+   "checkedAt": "2026-11-28T23:44:29.353Z",
    "success": true
   },
   "spiegel": {
-   "checkedAt": "2026-11-28T23:42:28.680Z",
+   "checkedAt": "2026-11-28T23:44:29.985Z",
    "success": true
   },
   "bild": {
-   "checkedAt": "2026-11-28T23:42:28.738Z",
+   "checkedAt": "2026-11-28T23:44:30.118Z",
    "success": true
   },
   "lemonde": {
-   "checkedAt": "2026-11-28T23:42:28.986Z",
-   "success": true
-  },
-  "rainews": {
-   "checkedAt": "2026-11-28T23:42:29.278Z",
+   "checkedAt": "2026-11-28T23:44:30.553Z",
    "success": true
   },
   "krone": {
-   "checkedAt": "2026-11-28T23:42:29.592Z",
+   "checkedAt": "2026-11-28T23:44:30.811Z",
+   "success": true
+  },
+  "rainews": {
+   "checkedAt": "2026-11-28T23:44:33.281Z",
    "success": true
   },
   "elpais": {
-   "checkedAt": "2026-11-28T23:42:30.621Z",
+   "checkedAt": "2026-11-28T23:44:34.783Z",
    "success": true
   }
  },
