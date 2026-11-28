@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-11-28T16:02:30.538Z",
+ "generatedAt": "2026-11-28T16:04:33.748Z",
  "sources": {
   "siol": [
    {
-    "title": "Po Prevc prek 140 metrov tudi Zajc! #vŽivo",
+    "title": "Po Prevcu prek 140 metrov tudi Zajc! #vŽivo",
     "link": "https://siol.net/sportal/zimski-sporti/bodo-slovenski-orli-na-finskem-popravili-vtis-707421",
     "image": "https://siol.net/media/img/6f/f2/fb5e083e47d4c0dfe0b1.jpeg",
     "date": 1795881300000
@@ -80,7 +80,13 @@
     "title": "Bezzecchi dobil zadnji sprint sezone, Marquez po kazni in okvari le 13.",
     "link": "https://www.24ur.com/sport/motogp/sprint-dirka-osrednja-preizkusnja-spektakla-v-valencii-se-prej-kvalifikacije.html",
     "image": "https://images.24ur.com/media/images/213xX/Nov2026/bfc95a2cbb13b1ae7162_63686488.jpg?v=6d5b&fop=fp:0.52:0.46",
-    "date": 1795881655000
+    "date": 1795881777000
+   },
+   {
+    "title": "Vzpodbuden nastop Domna Prevca v prvi seriji",
+    "link": "https://www.24ur.com/sport/zimski_sporti/odlicen-nastop-domna-prevca-v-prvi-seriji.html",
+    "image": "https://images.24ur.com/media/images/213xX/Nov2026/37bfe15538731ff49190_63683281.jpg?v=5a13&fop=fp:0.42:0.24",
+    "date": 1795881366000
    },
    {
     "title": "Marquezova izbranka izlila svoja čustva: Kakšna pustolovščina, ljubezen moja",
@@ -141,12 +147,6 @@
     "link": "https://www.24ur.com/novice/slovenija/obcani-skofje-loke-opozarjajo-na-neizvedene-protipoplavne-ukrepe.html",
     "image": "https://images.24ur.com/media/images/213xX/Nov2026/48d8432b5aa0a44ccb4f_63686431.jpg?v=c101&fop=fp:0.35:0.30",
     "date": 1795869191000
-   },
-   {
-    "title": "Scarlett Johansson: Starševstvo spremeni tvojo DNK",
-    "link": "https://www.24ur.com/popin/tuja-scena/scarlett-johansson-starsevstvo-spremeni-tvoj-dnk.html",
-    "image": "https://images.24ur.com/media/images/213xX/Nov2026/6a60df71266bf2357a06_63686424.jpg?v=503a&fop=fp:0.46:0.46",
-    "date": 1795868882000
    }
   ],
   "rtvslo": [
@@ -508,6 +508,13 @@
     "titleSl": "Kaj je najbogatejši človek na svetu storil za najrevnejše otroke na svetu"
    },
    {
+    "title": "I Survived Auschwitz. A New Play Shows the Leisure Time of My Captors.",
+    "link": "https://www.nytimes.com/2026/11/28/opinion/holocaust-auschwitz-broadway-play-blueberries.html",
+    "image": "https://static01.nyt.com/images/2026/11/28/opinion/28Weiss/28Weiss-mediumSquareAt3X.jpg",
+    "date": 1795867218000,
+    "titleSl": "Preživela sem Auschwitz. Nova predstava prikazuje prosti čas mojih ugrabiteljev."
+   },
+   {
     "title": "Princess Catherine’s Cancer Documentary ‘Heal’: 3 Takeaways",
     "link": "https://www.nytimes.com/2026/11/27/world/europe/princess-catherine-kate-heal-cancer-documentary.html",
     "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27int-uk-royals-catherine-cancer--pkgv/27int-uk-royals-catherine-cancer--pkgv-mediumSquareAt3X.jpg",
@@ -534,13 +541,6 @@
     "image": "https://static01.nyt.com/images/2026/11/23/multimedia/00DC-SNAP-CUTS-wthl/00DC-SNAP-CUTS-wthl-mediumSquareAt3X.jpg",
     "date": 1795860138000,
     "titleSl": "Milijoni otrok izgubljajo bone za hrano"
-   },
-   {
-    "title": "Canada’s Arctic Reservists Know the Land. Fewer Young People Do.",
-    "link": "https://www.nytimes.com/2026/11/28/world/canada/canada-rangers-quebec-arctic-military.html",
-    "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-Canada-rangers-01-kzlq-copy-promo/28int-Canada-rangers-01-kzlq-mediumSquareAt3X.jpg",
-    "date": 1795860044000,
-    "titleSl": "Kanadski rezervisti na Arktiki poznajo to območje. Mladih, ki to počnejo, je vse manj."
    }
   ],
   "bbc": [
@@ -975,18 +975,32 @@
   ],
   "krone": [
    {
+    "title": "Wilhelm und Weißenböck - Gold und Bronze in Chinas höchstem Wolkenkratzer",
+    "link": "https://www.krone.at/4394168",
+    "image": "https://imgl.krone.at/scaled/4394207/vaaa614/full.jpg",
+    "date": 1795881793000,
+    "titleSl": "Wilhelm und Weißenböck – zlato in bron v najvišjem kitajskem nebotičniku"
+   },
+   {
+    "title": "Investition - Mit Klimabeton gebaut: Neue Haltestelle in Klaus",
+    "link": "https://www.krone.at/4392783",
+    "image": "https://imgl.krone.at/scaled/4392922/v6bd1f3/full.jpg",
+    "date": 1795881779000,
+    "titleSl": "Naložba – Gradnja s klimatskim betonom: nova avtobusna postaja v Klausu"
+   },
+   {
+    "title": "Bundesliga im Ticker - JETZT LIVE: Austria Wien gegen Wolfsberger AC!",
+    "link": "https://www.krone.at/4392971",
+    "image": "https://imgl.krone.at/scaled/4272420/v6b44eb/full.jpg",
+    "date": 1795881752000,
+    "titleSl": "Bundesliga v Tickerju – ZDAJ V ŽIVO: Austria Wien proti Wolfsberger AC!"
+   },
+   {
     "title": "„Krone“-Platzl - Im Tivoli Stadion wurde nicht nur Fußball gespielt",
     "link": "https://www.krone.at/4393864",
     "image": "https://imgl.krone.at/scaled/4393875/v72ba18/full.jpg",
     "date": 1795881601000,
     "titleSl": "»Krone«-Platzl – Na stadionu Tivoli se ni igral samo nogomet"
-   },
-   {
-    "title": "Wilhelm und Weißenböck - Gold und Bronze in Chinas höchstem Wolkenkratzer",
-    "link": "https://www.krone.at/4394168",
-    "image": "https://imgl.krone.at/scaled/4394207/vaaa614/full.jpg",
-    "date": 1795881481000,
-    "titleSl": "Wilhelm und Weißenböck – zlato in bron v najvišjem kitajskem nebotičniku"
    },
    {
     "title": "Deutsche Bundesliga - LIVE: Schalke desolat! 1:5 bei Paderborn zurück",
@@ -1043,20 +1057,6 @@
     "image": "https://imgl.krone.at/scaled/4393893/vac23cb/full.jpg",
     "date": 1795880107000,
     "titleSl": "Primerjava cen – Zakaj je »nujna oskrba« pri strokovnjakih za pokojninsko zavarovanje dražja"
-   },
-   {
-    "title": "Weltcup im Ticker - LIVE: Springen unsere Adler erneut zum Sieg?",
-    "link": "https://www.krone.at/4392382",
-    "image": "https://imgl.krone.at/scaled/4392383/ve8e082/full.jpg",
-    "date": 1795880027000,
-    "titleSl": "Svetovni pokal v živo – BOJO NAŠI ORLI PONOVNO SKOČILI DO ZMAGE?"
-   },
-   {
-    "title": "„Man spürt Energie“ - Landestheater taucht in Welt von Stefan Zweig ein",
-    "link": "https://www.krone.at/4392853",
-    "image": "https://imgl.krone.at/scaled/4392856/v927e24/full.jpg",
-    "date": 1795879858000,
-    "titleSl": "»Man spürt Energie« – Deželno gledališče se potopi v svet Stefana Zweiga"
    }
   ],
   "rainews": [
@@ -1147,6 +1147,13 @@
   ],
   "lemonde": [
    {
+    "title": "A un banquet du Canon français, à Biarritz, des manifestants bloquent les participants ; des policiers blessés",
+    "link": "https://www.lemonde.fr/societe/article/2026/11/28/a-un-banquet-du-canon-francais-a-biarritz-des-manifestants-bloquent-les-participants-des-policiers-blesses_6816103_3225.html",
+    "image": "https://img.lemde.fr/2026/11/28/688/0/8256/4128/644/322/60/0/a6c9bbf_ftp-1-jljyi22hgabt-afp-d8vz8t8.jpg",
+    "date": 1795881634000,
+    "titleSl": "Na banketu francoskega Canona v Biarritzu so protestniki blokirali udeležence; policisti so bili poškodovani."
+   },
+   {
     "title": "Guerre en Ukraine : dans les tranchées d’une forêt de la banlieue de Kiev, des adolescents s’entraînent à la guerre",
     "link": "https://www.lemonde.fr/international/article/2026/11/28/guerre-en-ukraine-dans-les-tranchees-d-une-foret-de-la-banlieue-de-kiev-des-adolescents-s-entrainent-a-la-guerre_6816126_3210.html",
     "image": "https://img.lemde.fr/2026/11/26/518/0/3002/1501/644/322/60/0/7e60246_upload-1-9wjeshlwl5s1-raf-ukr-ados-003.JPG",
@@ -1196,11 +1203,11 @@
     "titleSl": "»Čeprav je politični kontekst tam veliko ugodnejši, ne smemo pričakovati zagotove ali hitre vrnitve Združenega kraljestva v Evropsko unijo.«"
    },
    {
-    "title": "Fuites de Beauvau vers le RN : Ambroise de Rancourt, le missus dominicus de Marine Le Pen auprès des grands patrons et de la haute fonction publique",
+    "title": "Fuites de Beauvau vers le RN : Ambroise de Rancourt, l’émissaire de Marine Le Pen auprès des grands patrons et de la haute fonction publique",
     "link": "https://www.lemonde.fr/politique/article/2026/11/28/fuites-de-beauvau-vers-le-rn-ambroise-de-rancourt-le-missi-dominici-de-marine-le-pen-aupres-des-grands-patrons-et-de-la-haute-fonction-publique_6816116_823448.html",
     "image": "https://img.lemde.fr/2026/11/28/0/141/3456/1728/644/322/60/0/46f15fe_ftp-1-vx8vmd9o7epg-afp-d8vx7we.jpg",
     "date": 1795877542000,
-    "titleSl": "Informacije, ki so pricurljale iz Beauvauja v zvezi z Nacionalnim združenjem: Ambroise de Rancourt, missus dominicus Marine Le Pen pri velikih podjetnikih in visokih državnih uradnikih"
+    "titleSl": "Informacije, ki so pricurljale iz Beauvauja v zvezi z Nacionalnim združenjem: Ambroise de Rancourt, odposlanec Marine Le Pen pri visokih vodilnih delavcih in visokih državnih uradnikih"
    },
    {
     "title": "En Albanie, des milliers de personnes manifestent contre le pouvoir ; de nouveaux heurts avec la police à Tirana",
@@ -1222,13 +1229,6 @@
     "image": "https://img.lemde.fr/2026/11/22/563/0/5327/2663/644/322/60/0/56a7f94_ftp-1-8rguqpjfbjt1-2026-11-22t023856z-1842618416-rc27rba873u7-rtrmadp-3-mexico-chapoisidro.JPG",
     "date": 1795875154000,
     "titleSl": "Mehika: prvi pozitivni rezultati varnostne politike predsednice Claudie Sheinbaum"
-   },
-   {
-    "title": "Bronson Reed, star du catch, est mort à 38 ans « à la suite de complications médicales », quelques semaines après un combat à Riyad",
-    "link": "https://www.lemonde.fr/disparitions/article/2026/11/28/bronson-reed-star-du-catch-est-mort-a-38-ans-a-la-suite-de-complications-medicales-quelques-semaines-apres-un-combat-a-riyad_6816112_3382.html",
-    "image": "https://img.lemde.fr/2026/11/28/992/0/2458/1229/644/322/60/0/fab90b5_ftp-1-oxlqpwo6hu10-afp-d8vr8nr.jpg",
-    "date": 1795874799000,
-    "titleSl": "Bronson Reed, zvezda resničnega wrestlinga, je umrl v starosti 38 let »zaradi zdravstvenih zapletov«, nekaj tednov po dvoboju v Rijadu."
    }
   ],
   "elpais": [
@@ -1320,27 +1320,23 @@
  },
  "sourceStatus": {
   "24ur": {
-   "checkedAt": "2026-11-28T16:02:24.858Z",
+   "checkedAt": "2026-11-28T16:04:25.106Z",
    "success": true
   },
   "rtvslo": {
-   "checkedAt": "2026-11-28T16:02:25.503Z",
+   "checkedAt": "2026-11-28T16:04:26.032Z",
    "success": true
   },
   "siol": {
-   "checkedAt": "2026-11-28T16:02:25.547Z",
+   "checkedAt": "2026-11-28T16:04:26.138Z",
    "success": true
   },
   "zurnal": {
-   "checkedAt": "2026-11-28T16:02:25.648Z",
+   "checkedAt": "2026-11-28T16:04:26.270Z",
    "success": true
   },
   "hop": {
-   "checkedAt": "2026-11-28T16:02:26.226Z",
-   "success": true
-  },
-  "nyt": {
-   "checkedAt": "2026-11-28T16:02:26.411Z",
+   "checkedAt": "2026-11-28T16:04:26.864Z",
    "success": true
   },
   "guardian": {
@@ -1348,39 +1344,43 @@
    "success": false
   },
   "bbc": {
-   "checkedAt": "2026-11-28T16:02:26.580Z",
-   "success": true
-  },
-  "reuters": {
-   "checkedAt": "2026-11-28T16:02:26.951Z",
+   "checkedAt": "2026-11-28T16:04:27.221Z",
    "success": true
   },
   "aljazeera": {
-   "checkedAt": "2026-11-28T16:02:28.317Z",
+   "checkedAt": "2026-11-28T16:04:27.234Z",
+   "success": true
+  },
+  "reuters": {
+   "checkedAt": "2026-11-28T16:04:27.577Z",
+   "success": true
+  },
+  "nyt": {
+   "checkedAt": "2026-11-28T16:04:29.137Z",
    "success": true
   },
   "bild": {
-   "checkedAt": "2026-11-28T16:02:28.442Z",
+   "checkedAt": "2026-11-28T16:04:29.668Z",
    "success": true
   },
   "spiegel": {
-   "checkedAt": "2026-11-28T16:02:28.739Z",
-   "success": true
-  },
-  "krone": {
-   "checkedAt": "2026-11-28T16:02:28.798Z",
+   "checkedAt": "2026-11-28T16:04:29.706Z",
    "success": true
   },
   "rainews": {
-   "checkedAt": "2026-11-28T16:02:29.129Z",
+   "checkedAt": "2026-11-28T16:04:30.046Z",
    "success": true
   },
   "lemonde": {
-   "checkedAt": "2026-11-28T16:02:30.239Z",
+   "checkedAt": "2026-11-28T16:04:32.634Z",
+   "success": true
+  },
+  "krone": {
+   "checkedAt": "2026-11-28T16:04:33.087Z",
    "success": true
   },
   "elpais": {
-   "checkedAt": "2026-11-28T16:02:30.537Z",
+   "checkedAt": "2026-11-28T16:04:33.747Z",
    "success": true
   }
  },
