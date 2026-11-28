@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T17:22:27.770Z",
+ "generatedAt": "2026-11-28T17:24:24.881Z",
  "sources": {
   "siol": [
    {
@@ -80,7 +80,7 @@
     "title": "Einbacherju zmaga, Slovenci brez prve petnajsterice",
     "link": "https://www.24ur.com/sport/zimski_sporti/odlicen-nastop-domna-prevca-v-prvi-seriji.html",
     "image": "https://images.24ur.com/media/images/213xX/Nov2026/37bfe15538731ff49190_63683281.jpg?v=5a13&fop=fp:0.42:0.24",
-    "date": 1795886444000
+    "date": 1795886466000
    },
    {
     "title": "Tožba Argentine padla, Britanci in Izraelci bodo črpali nafto",
@@ -975,6 +975,13 @@
   ],
   "krone": [
    {
+    "title": "Formel 1 im Ticker - LIVE: Wer rast zur Pole-Position in Katar?",
+    "link": "https://www.krone.at/4392365",
+    "image": "https://imgl.krone.at/scaled/4363705/vcda918/full.jpg",
+    "date": 1795886597000,
+    "titleSl": "Formula 1 v novicah – V ŽIVO: Kdo bo osvojil najboljši štartni položaj v Katarju?"
+   },
+   {
     "title": "Premier League - Böse 0:4-Klatsche verschärft Krise von ManUnited",
     "link": "https://www.krone.at/4394393",
     "image": "https://imgl.krone.at/scaled/4394394/v63ce86/full.jpg",
@@ -1050,13 +1057,6 @@
     "image": "https://imgl.krone.at/scaled/4392908/v3ced2f/full.jpg",
     "date": 1795885223000,
     "titleSl": "Podarite »iskre toplote« – Grünwidl: »Vsi lahko naredimo svet svetlejši«"
-   },
-   {
-    "title": "Formel 1 im Ticker - LIVE: Wer rast zur Pole-Position in Katar?",
-    "link": "https://www.krone.at/4392365",
-    "image": "https://imgl.krone.at/scaled/4363705/vcda918/full.jpg",
-    "date": 1795885206000,
-    "titleSl": "Formula 1 v novicah – V ŽIVO: Kdo bo osvojil najboljši štartni položaj v Katarju?"
    }
   ],
   "rainews": [
@@ -1320,23 +1320,27 @@
  },
  "sourceStatus": {
   "24ur": {
-   "checkedAt": "2026-11-28T17:22:22.680Z",
-   "success": true
-  },
-  "siol": {
-   "checkedAt": "2026-11-28T17:22:23.296Z",
+   "checkedAt": "2026-11-28T17:24:21.489Z",
    "success": true
   },
   "rtvslo": {
-   "checkedAt": "2026-11-28T17:22:23.430Z",
-   "success": true
-  },
-  "hop": {
-   "checkedAt": "2026-11-28T17:22:24.143Z",
+   "checkedAt": "2026-11-28T17:24:22.284Z",
    "success": true
   },
   "zurnal": {
-   "checkedAt": "2026-11-28T17:22:24.364Z",
+   "checkedAt": "2026-11-28T17:24:22.382Z",
+   "success": true
+  },
+  "siol": {
+   "checkedAt": "2026-11-28T17:24:22.537Z",
+   "success": true
+  },
+  "hop": {
+   "checkedAt": "2026-11-28T17:24:22.988Z",
+   "success": true
+  },
+  "aljazeera": {
+   "checkedAt": "2026-11-28T17:24:23.374Z",
    "success": true
   },
   "guardian": {
@@ -1344,43 +1348,39 @@
    "success": false
   },
   "bbc": {
-   "checkedAt": "2026-11-28T17:22:24.743Z",
-   "success": true
-  },
-  "aljazeera": {
-   "checkedAt": "2026-11-28T17:22:24.798Z",
+   "checkedAt": "2026-11-28T17:24:23.460Z",
    "success": true
   },
   "nyt": {
-   "checkedAt": "2026-11-28T17:22:24.910Z",
+   "checkedAt": "2026-11-28T17:24:23.527Z",
    "success": true
   },
   "reuters": {
-   "checkedAt": "2026-11-28T17:22:25.099Z",
-   "success": true
-  },
-  "lemonde": {
-   "checkedAt": "2026-11-28T17:22:25.617Z",
-   "success": true
-  },
-  "spiegel": {
-   "checkedAt": "2026-11-28T17:22:25.646Z",
-   "success": true
-  },
-  "rainews": {
-   "checkedAt": "2026-11-28T17:22:25.812Z",
+   "checkedAt": "2026-11-28T17:24:23.751Z",
    "success": true
   },
   "bild": {
-   "checkedAt": "2026-11-28T17:22:27.242Z",
+   "checkedAt": "2026-11-28T17:24:23.945Z",
    "success": true
   },
   "krone": {
-   "checkedAt": "2026-11-28T17:22:27.618Z",
+   "checkedAt": "2026-11-28T17:24:24.261Z",
+   "success": true
+  },
+  "spiegel": {
+   "checkedAt": "2026-11-28T17:24:24.508Z",
+   "success": true
+  },
+  "rainews": {
+   "checkedAt": "2026-11-28T17:24:24.565Z",
+   "success": true
+  },
+  "lemonde": {
+   "checkedAt": "2026-11-28T17:24:24.662Z",
    "success": true
   },
   "elpais": {
-   "checkedAt": "2026-11-28T17:22:27.769Z",
+   "checkedAt": "2026-11-28T17:24:24.880Z",
    "success": true
   }
  },
