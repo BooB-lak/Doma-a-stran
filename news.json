@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T22:52:42.213Z",
+ "generatedAt": "2026-11-28T22:54:30.315Z",
  "sources": {
   "siol": [
    {
@@ -83,6 +83,12 @@
     "date": 1795906167000
    },
    {
+    "title": "Bellingham izključen zaradi simuliranja, Atleticu se smeji",
+    "link": "https://www.24ur.com/sport/nogomet/sok-v-madridu-kjer-se-smeji-atleticu.html",
+    "image": "https://images.24ur.com/media/images/213xX/Sep2026/cdf5ef53ed70838d63b2_63650009.jpg?v=ebc5&fop=fp:0.43:0.22",
+    "date": 1795905207000
+   },
+   {
     "title": "S kom na Otoku sodelovati in kam vlagati?",
     "link": "https://www.24ur.com/novice/gospodarstvo/s-kom-na-otoku-sodelovati-in-kam-vlagati.html",
     "image": "https://images.24ur.com/media/images/213xX/Nov2026/1ff8fb518b2ac2b223a9_63686561.jpg?v=c80a&fop=fp:0.51:0.39",
@@ -141,12 +147,6 @@
     "link": "https://www.24ur.com/sport/zimski_sporti/odlicen-nastop-domna-prevca-v-prvi-seriji.html",
     "image": "https://images.24ur.com/media/images/213xX/Nov2026/37bfe15538731ff49190_63683281.jpg?v=5a13&fop=fp:0.42:0.24",
     "date": 1795888119000
-   },
-   {
-    "title": "Tožba Argentine padla, Britanci in Izraelci bodo črpali nafto",
-    "link": "https://www.24ur.com/novice/tujina/tozba-argentine-padla-britanci-in-izraelci-bodo-crpali-nafto.html",
-    "image": "https://images.24ur.com/media/images/213xX/Apr2026/4f15240a78e166be8d18_63577382.jpg?v=ee8f&fop=fp:0.50:0.39",
-    "date": 1795885868000
    }
   ],
   "rtvslo": [
@@ -1319,31 +1319,23 @@
  },
  "sourceStatus": {
   "24ur": {
-   "checkedAt": "2026-11-28T22:52:26.542Z",
+   "checkedAt": "2026-11-28T22:54:24.945Z",
    "success": true
   },
   "rtvslo": {
-   "checkedAt": "2026-11-28T22:52:27.319Z",
-   "success": true
-  },
-  "siol": {
-   "checkedAt": "2026-11-28T22:52:27.336Z",
-   "success": true
-  },
-  "hop": {
-   "checkedAt": "2026-11-28T22:52:28.160Z",
+   "checkedAt": "2026-11-28T22:54:25.898Z",
    "success": true
   },
   "zurnal": {
-   "checkedAt": "2026-11-28T22:52:28.257Z",
+   "checkedAt": "2026-11-28T22:54:26.141Z",
    "success": true
   },
-  "aljazeera": {
-   "checkedAt": "2026-11-28T22:52:28.511Z",
+  "siol": {
+   "checkedAt": "2026-11-28T22:54:26.350Z",
    "success": true
   },
-  "bbc": {
-   "checkedAt": "2026-11-28T22:52:28.634Z",
+  "hop": {
+   "checkedAt": "2026-11-28T22:54:26.571Z",
    "success": true
   },
   "guardian": {
@@ -1351,35 +1343,43 @@
    "success": false
   },
   "nyt": {
-   "checkedAt": "2026-11-28T22:52:28.772Z",
+   "checkedAt": "2026-11-28T22:54:27.001Z",
+   "success": true
+  },
+  "bbc": {
+   "checkedAt": "2026-11-28T22:54:27.004Z",
+   "success": true
+  },
+  "aljazeera": {
+   "checkedAt": "2026-11-28T22:54:27.053Z",
    "success": true
   },
   "reuters": {
-   "checkedAt": "2026-11-28T22:52:38.522Z",
-   "success": true
-  },
-  "krone": {
-   "checkedAt": "2026-11-28T22:52:39.036Z",
-   "success": true
-  },
-  "lemonde": {
-   "checkedAt": "2026-11-28T22:52:39.310Z",
+   "checkedAt": "2026-11-28T22:54:27.140Z",
    "success": true
   },
   "bild": {
-   "checkedAt": "2026-11-28T22:52:39.465Z",
-   "success": true
-  },
-  "rainews": {
-   "checkedAt": "2026-11-28T22:52:39.526Z",
+   "checkedAt": "2026-11-28T22:54:27.747Z",
    "success": true
   },
   "spiegel": {
-   "checkedAt": "2026-11-28T22:52:40.916Z",
+   "checkedAt": "2026-11-28T22:54:27.989Z",
+   "success": true
+  },
+  "lemonde": {
+   "checkedAt": "2026-11-28T22:54:28.140Z",
+   "success": true
+  },
+  "rainews": {
+   "checkedAt": "2026-11-28T22:54:28.151Z",
+   "success": true
+  },
+  "krone": {
+   "checkedAt": "2026-11-28T22:54:28.636Z",
    "success": true
   },
   "elpais": {
-   "checkedAt": "2026-11-28T22:52:42.212Z",
+   "checkedAt": "2026-11-28T22:54:30.314Z",
    "success": true
   }
  },
