@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T13:18:39.480Z",
+ "generatedAt": "2026-11-28T13:20:47.607Z",
  "sources": {
   "siol": [
    {
@@ -77,6 +77,12 @@
   ],
   "24ur": [
    {
+    "title": "Nika Prevc na vrhu po prvi seriji",
+    "link": "https://www.24ur.com/sport/zimski_sporti/nika-prevc-najboljsa-v-kvalifikacijah.html",
+    "image": "https://images.24ur.com/media/images/213xX/Nov2026/bbc748d3385b712d5102_63686423.jpg?v=3213&fop=fp:0.66:0.25",
+    "date": 1795871886000
+   },
+   {
     "title": "Potopljeni tanker z več milijoni litrov dizla bodo odvlekli v pristanišče",
     "link": "https://www.24ur.com/novice/tujina/potopljeni-tanker-z-vec-milijoni-litrov-dizla-bodo-odvlekli-v-pristanisce.html",
     "image": "https://images.24ur.com/media/images/213xX/Nov2026/1dd60f3c7625aa6692fc_63686442.jpg?v=19fc&fop=fp:0.38:0.44",
@@ -99,12 +105,6 @@
     "link": "https://www.24ur.com/novice/dejstva/prepolni-avtobusi-zamude-in-izgubljene-ure.html",
     "image": "https://images.24ur.com/media/images/213xX/Nov2026/915af32d1180238a03e9_63685910.png?v=c4ef&fop=fp:0.46:0.47",
     "date": 1795868547000
-   },
-   {
-    "title": "Nika Prevc najboljša v kvalifikacijah, v finalu pet Slovenk",
-    "link": "https://www.24ur.com/sport/zimski_sporti/nika-prevc-najboljsa-v-kvalifikacijah.html",
-    "image": "https://images.24ur.com/media/images/213xX/Nov2026/bbc748d3385b712d5102_63686423.jpg?v=3213&fop=fp:0.66:0.25",
-    "date": 1795867892000
    },
    {
     "title": "Nenavaden navijaški vdor: čez travo se je zapeljal kar s skirojem",
@@ -975,6 +975,13 @@
   ],
   "krone": [
    {
+    "title": "Amstetten vor Derby - Familie lässt es brennen: „Sieg ist eingeplant!“",
+    "link": "https://www.krone.at/4393855",
+    "image": "https://imgl.krone.at/scaled/4393866/v186b0a/full.jpg",
+    "date": 1795872002000,
+    "titleSl": "Amstetten pred derbijem – družina je vneto razpoložena: »Zmaga je načrtovana!«"
+   },
+   {
     "title": "Viele Themen sind tabu - Prinz Harry verpasst TV-Journalisten Maulkorb",
     "link": "https://www.krone.at/4393820",
     "image": "https://imgl.krone.at/scaled/4381367/v8651c6/full.jpg",
@@ -987,13 +994,6 @@
     "image": "https://imgl.krone.at/scaled/4393876/va1c6b0/full.jpg",
     "date": 1795871745000,
     "titleSl": "Gasilci na delu – Varnostna ograja je nabodla avtomobil: Voznik ni bil poškodovan"
-   },
-   {
-    "title": "Amstetten vor Derby - Familie lässt es brennen: „Sieg ist eingeplant!“",
-    "link": "https://www.krone.at/4393855",
-    "image": "https://imgl.krone.at/scaled/4393866/v186b0a/full.jpg",
-    "date": 1795871713000,
-    "titleSl": "Amstetten pred derbijem – družina je vneto razpoložena: »Zmaga je načrtovana!«"
    },
    {
     "title": "Explosion und Rauch - 17 Menschen bei Vorbereitung für Hochzeit getötet",
@@ -1319,31 +1319,27 @@
  },
  "sourceStatus": {
   "24ur": {
-   "checkedAt": "2026-11-28T13:18:24.635Z",
+   "checkedAt": "2026-11-28T13:20:42.542Z",
    "success": true
   },
   "rtvslo": {
-   "checkedAt": "2026-11-28T13:18:25.347Z",
-   "success": true
-  },
-  "siol": {
-   "checkedAt": "2026-11-28T13:18:25.757Z",
+   "checkedAt": "2026-11-28T13:20:43.371Z",
    "success": true
   },
   "zurnal": {
-   "checkedAt": "2026-11-28T13:18:26.102Z",
+   "checkedAt": "2026-11-28T13:20:43.500Z",
+   "success": true
+  },
+  "siol": {
+   "checkedAt": "2026-11-28T13:20:43.804Z",
    "success": true
   },
   "hop": {
-   "checkedAt": "2026-11-28T13:18:26.374Z",
+   "checkedAt": "2026-11-28T13:20:44.217Z",
    "success": true
   },
   "nyt": {
-   "checkedAt": "2026-11-28T13:18:26.575Z",
-   "success": true
-  },
-  "aljazeera": {
-   "checkedAt": "2026-11-28T13:18:26.655Z",
+   "checkedAt": "2026-11-28T13:20:44.423Z",
    "success": true
   },
   "guardian": {
@@ -1351,35 +1347,39 @@
    "success": false
   },
   "bbc": {
-   "checkedAt": "2026-11-28T13:18:26.696Z",
+   "checkedAt": "2026-11-28T13:20:44.512Z",
+   "success": true
+  },
+  "aljazeera": {
+   "checkedAt": "2026-11-28T13:20:44.584Z",
    "success": true
   },
   "reuters": {
-   "checkedAt": "2026-11-28T13:18:32.624Z",
-   "success": true
-  },
-  "spiegel": {
-   "checkedAt": "2026-11-28T13:18:33.113Z",
-   "success": true
-  },
-  "rainews": {
-   "checkedAt": "2026-11-28T13:18:33.629Z",
-   "success": true
-  },
-  "bild": {
-   "checkedAt": "2026-11-28T13:18:34.235Z",
-   "success": true
-  },
-  "lemonde": {
-   "checkedAt": "2026-11-28T13:18:34.864Z",
+   "checkedAt": "2026-11-28T13:20:44.960Z",
    "success": true
   },
   "krone": {
-   "checkedAt": "2026-11-28T13:18:37.900Z",
+   "checkedAt": "2026-11-28T13:20:45.296Z",
+   "success": true
+  },
+  "spiegel": {
+   "checkedAt": "2026-11-28T13:20:45.368Z",
+   "success": true
+  },
+  "bild": {
+   "checkedAt": "2026-11-28T13:20:45.398Z",
+   "success": true
+  },
+  "rainews": {
+   "checkedAt": "2026-11-28T13:20:45.869Z",
+   "success": true
+  },
+  "lemonde": {
+   "checkedAt": "2026-11-28T13:20:47.494Z",
    "success": true
   },
   "elpais": {
-   "checkedAt": "2026-11-28T13:18:39.479Z",
+   "checkedAt": "2026-11-28T13:20:47.606Z",
    "success": true
   }
  },
