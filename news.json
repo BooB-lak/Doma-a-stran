@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T22:30:58.413Z",
+ "generatedAt": "2026-11-28T22:32:34.296Z",
  "sources": {
   "siol": [
    {
@@ -889,6 +889,12 @@
   ],
   "bild": [
    {
+    "title": "Polizeieinsatz in München - 10.000 Fans stürmen Harry-Potter-Weihnachtsmarkt",
+    "link": "https://www.bild.de/regional/muenchen/harry-potter-weihnachtsmarkt-polizei-stoppt-massenansturm-6b0b296c741a4ef94784bc17",
+    "image": "https://images.bild.de/6b0b296c741a4ef94784bc17/653c76126013d0e97b96d74778c7401d,674c1584?w=1280",
+    "date": 1795904926000
+   },
+   {
     "title": "Agit Kabayel gegen Nelson Hysa - Box-Schlacht des Jahres! JETZT!",
     "link": "https://www.bild.de/sport/mehr-sport/agit-kabayel-gegen-nelson-hysa-hier-im-liveticker-verfolgen-6b0a962c7df78695bac9686d",
     "image": "https://images.bild.de/6b0a962c7df78695bac9686d/89c9dc4e65795cfd487af9298195e2fa,5d5d79c7?w=1280",
@@ -964,13 +970,6 @@
     "image": "https://images.bild.de/6b0b2f9940c21e9826f59304/036bf28aa9f643f91b9a5750605946c7,688f1485?w=1280",
     "date": 1795900978000,
     "titleSl": "Jakost 5,0 – Potres je stresel Los Angeles"
-   },
-   {
-    "title": "Knauff und Ebnoutalib knipsen - Eintracht beweist in Stuttgart Moral!",
-    "link": "https://www.bild.de/sport/fussball/eintracht-frankfurt-beweist-beim-vfb-moral-7-treffer-fuer-ebnoutalib-6b0b0dd1741a4ef94784ba20",
-    "image": "https://images.bild.de/6b0b0dd1741a4ef94784ba20/186e7c35b80019edd1be921326f46f37,fb3b53d0?w=1280",
-    "date": 1795900485000,
-    "titleSl": "Knauff in Ebnoutalib sta zadela – Eintracht je v Stuttgartu pokazal karakter!"
    }
   ],
   "krone": [
@@ -1319,31 +1318,23 @@
  },
  "sourceStatus": {
   "24ur": {
-   "checkedAt": "2026-11-28T22:30:52.666Z",
+   "checkedAt": "2026-11-28T22:32:29.937Z",
    "success": true
   },
   "siol": {
-   "checkedAt": "2026-11-28T22:30:53.385Z",
-   "success": true
-  },
-  "rtvslo": {
-   "checkedAt": "2026-11-28T22:30:53.507Z",
+   "checkedAt": "2026-11-28T22:32:30.959Z",
    "success": true
   },
   "zurnal": {
-   "checkedAt": "2026-11-28T22:30:53.712Z",
+   "checkedAt": "2026-11-28T22:32:30.995Z",
+   "success": true
+  },
+  "rtvslo": {
+   "checkedAt": "2026-11-28T22:32:31.053Z",
    "success": true
   },
   "hop": {
-   "checkedAt": "2026-11-28T22:30:54.270Z",
-   "success": true
-  },
-  "aljazeera": {
-   "checkedAt": "2026-11-28T22:30:54.605Z",
-   "success": true
-  },
-  "bbc": {
-   "checkedAt": "2026-11-28T22:30:54.618Z",
+   "checkedAt": "2026-11-28T22:32:31.551Z",
    "success": true
   },
   "guardian": {
@@ -1351,35 +1342,43 @@
    "success": false
   },
   "nyt": {
-   "checkedAt": "2026-11-28T22:30:54.807Z",
+   "checkedAt": "2026-11-28T22:32:31.753Z",
+   "success": true
+  },
+  "aljazeera": {
+   "checkedAt": "2026-11-28T22:32:31.767Z",
+   "success": true
+  },
+  "bbc": {
+   "checkedAt": "2026-11-28T22:32:31.791Z",
    "success": true
   },
   "reuters": {
-   "checkedAt": "2026-11-28T22:30:54.940Z",
-   "success": true
-  },
-  "bild": {
-   "checkedAt": "2026-11-28T22:30:55.520Z",
-   "success": true
-  },
-  "spiegel": {
-   "checkedAt": "2026-11-28T22:30:55.610Z",
+   "checkedAt": "2026-11-28T22:32:32.012Z",
    "success": true
   },
   "lemonde": {
-   "checkedAt": "2026-11-28T22:30:56.044Z",
-   "success": true
-  },
-  "krone": {
-   "checkedAt": "2026-11-28T22:30:56.274Z",
+   "checkedAt": "2026-11-28T22:32:32.135Z",
    "success": true
   },
   "rainews": {
-   "checkedAt": "2026-11-28T22:30:56.278Z",
+   "checkedAt": "2026-11-28T22:32:32.409Z",
+   "success": true
+  },
+  "spiegel": {
+   "checkedAt": "2026-11-28T22:32:32.524Z",
+   "success": true
+  },
+  "krone": {
+   "checkedAt": "2026-11-28T22:32:33.112Z",
+   "success": true
+  },
+  "bild": {
+   "checkedAt": "2026-11-28T22:32:33.412Z",
    "success": true
   },
   "elpais": {
-   "checkedAt": "2026-11-28T22:30:58.412Z",
+   "checkedAt": "2026-11-28T22:32:34.295Z",
    "success": true
   }
  },
