@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T03:16:30.222Z",
+ "generatedAt": "2026-11-29T03:18:32.782Z",
  "sources": {
   "siol": [
    {
@@ -373,9 +373,23 @@
   ],
   "reuters": [
    {
+    "title": "Penguins rally in final minute, upend reeling Leafs in OT",
+    "link": "https://www.reuters.com/sports/nhl/penguins-rally-final-minute-upend-reeling-leafs-ot--flm-2026-11-29/",
+    "image": "",
+    "date": 1795921973000,
+    "titleSl": "Penguinsi so se v zadnji minuti prebudili in v podaljšku premagali Leafs"
+   },
+   {
+    "title": "Connor Hellebuyck stifles former team as Devils win fourth straight",
+    "link": "https://www.reuters.com/sports/nhl/connor-hellebuyck-stifles-former-team-devils-win-fourth-straight--flm-2026-11-29/",
+    "image": "",
+    "date": 1795921671000,
+    "titleSl": "Connor Hellebuyck je ustavil nekdanjo ekipo, Devils pa so zabeležili četrto zaporedno zmago"
+   },
+   {
     "title": "Noah Laba’s first goal of season enough for Rangers to sneak past Flames",
     "link": "https://www.reuters.com/sports/nhl/noah-labas-first-goal-season-enough-rangers-sneak-past-flames--flm-2026-11-29/",
-    "image": "",
+    "image": "https://cloudfront-us-east-2.images.arcpublishing.com/reuters/KO4S4PHA2ZIA7B3NFMJ4GZ7QHY.jpg",
     "date": 1795921088000,
     "titleSl": "Prvi gol Noaha Labe v sezoni je bil dovolj, da so Rangersi premagali Flamese"
    },
@@ -441,20 +455,6 @@
     "image": "",
     "date": 1795917707000,
     "titleSl": "Vroči Hawksi se po nasprotnih izidih v pokalu lige NBA pomerijo z Knicksi"
-   },
-   {
-    "title": "With Jusuf Nurkic back, struggling Jazz face Suns",
-    "link": "https://www.reuters.com/sports/basketball/with-jusuf-nurkic-back-struggling-jazz-face-suns--flm-2026-11-29/",
-    "image": "",
-    "date": 1795915010000,
-    "titleSl": "Jazz, ki se muči, se bo pomeril s Suns, ko se bo vrnil Jusuf Nurkić"
-   },
-   {
-    "title": "China responds to Taiwan local elections with new call for 'reunification'",
-    "link": "https://www.reuters.com/world/china/china-says-reunification-cannot-be-stopped-after-taiwan-election-2026-11-29/",
-    "image": "https://cloudfront-us-east-2.images.arcpublishing.com/reuters/JZDA5OAWBZIEZK5QZKZ42PD2LA.jpg",
-    "date": 1795914901000,
-    "titleSl": "Kitajska se na lokalne volitve na Tajvanu odziva z novim pozivom k »ponovni združitvi«"
    }
   ],
   "nyt": [
@@ -1319,31 +1319,35 @@
  },
  "sourceStatus": {
   "24ur": {
-   "checkedAt": "2026-11-29T03:16:22.670Z",
-   "success": true
-  },
-  "siol": {
-   "checkedAt": "2026-11-29T03:16:23.183Z",
+   "checkedAt": "2026-11-29T03:18:23.518Z",
    "success": true
   },
   "rtvslo": {
-   "checkedAt": "2026-11-29T03:16:23.398Z",
+   "checkedAt": "2026-11-29T03:18:24.385Z",
    "success": true
   },
   "zurnal": {
-   "checkedAt": "2026-11-29T03:16:23.547Z",
+   "checkedAt": "2026-11-29T03:18:24.819Z",
+   "success": true
+  },
+  "siol": {
+   "checkedAt": "2026-11-29T03:18:24.844Z",
    "success": true
   },
   "hop": {
-   "checkedAt": "2026-11-29T03:16:24.220Z",
+   "checkedAt": "2026-11-29T03:18:25.420Z",
    "success": true
   },
   "nyt": {
-   "checkedAt": "2026-11-29T03:16:24.501Z",
+   "checkedAt": "2026-11-29T03:18:25.734Z",
+   "success": true
+  },
+  "aljazeera": {
+   "checkedAt": "2026-11-29T03:18:25.802Z",
    "success": true
   },
   "bbc": {
-   "checkedAt": "2026-11-29T03:16:24.637Z",
+   "checkedAt": "2026-11-29T03:18:25.804Z",
    "success": true
   },
   "guardian": {
@@ -1351,35 +1355,31 @@
    "success": false
   },
   "reuters": {
-   "checkedAt": "2026-11-29T03:16:25.043Z",
-   "success": true
-  },
-  "aljazeera": {
-   "checkedAt": "2026-11-29T03:16:27.635Z",
-   "success": true
-  },
-  "bild": {
-   "checkedAt": "2026-11-29T03:16:28.158Z",
+   "checkedAt": "2026-11-29T03:18:29.253Z",
    "success": true
   },
   "spiegel": {
-   "checkedAt": "2026-11-29T03:16:28.178Z",
+   "checkedAt": "2026-11-29T03:18:29.948Z",
    "success": true
   },
   "lemonde": {
-   "checkedAt": "2026-11-29T03:16:28.444Z",
+   "checkedAt": "2026-11-29T03:18:30.110Z",
+   "success": true
+  },
+  "bild": {
+   "checkedAt": "2026-11-29T03:18:30.282Z",
    "success": true
   },
   "rainews": {
-   "checkedAt": "2026-11-29T03:16:28.458Z",
+   "checkedAt": "2026-11-29T03:18:30.465Z",
    "success": true
   },
   "krone": {
-   "checkedAt": "2026-11-29T03:16:29.037Z",
+   "checkedAt": "2026-11-29T03:18:31.495Z",
    "success": true
   },
   "elpais": {
-   "checkedAt": "2026-11-29T03:16:30.221Z",
+   "checkedAt": "2026-11-29T03:18:32.781Z",
    "success": true
   }
  },
