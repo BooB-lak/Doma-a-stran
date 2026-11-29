@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T01:38:29.950Z",
+ "generatedAt": "2026-11-29T01:40:46.341Z",
  "sources": {
   "siol": [
    {
@@ -631,6 +631,12 @@
   ],
   "aljazeera": [
    {
+    "title": "Electric scooter interrupts Polish football match",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match?traffic_source=rss",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/wide-thumb-pitch-invader-1795915862.png?resize=1920%2C1080&quality=80",
+    "date": 1795915926000
+   },
+   {
     "title": "Men in Vienna rally against violence towards women",
     "link": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss",
     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0b6237bdd4-1795908151.jpg?resize=1920%2C1440",
@@ -706,13 +712,6 @@
     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0b319c-1795895708.jpg?resize=1920%2C1440",
     "date": 1795901647000,
     "titleSl": "Dve osebi sta umrli, ko je na grške otoke v 48 urah prispelo več sto migrantov"
-   },
-   {
-    "title": "Will Spain vote in the right wing for the first time in 50 years?",
-    "link": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795896388.jpg?resize=1920%2C1080&quality=80",
-    "date": 1795898854000,
-    "titleSl": "Ali bo Španija prvič v 50 letih glasovala za desnico?"
    }
   ],
   "guardian": [
@@ -1319,27 +1318,23 @@
  },
  "sourceStatus": {
   "24ur": {
-   "checkedAt": "2026-11-29T01:38:24.091Z",
+   "checkedAt": "2026-11-29T01:40:42.746Z",
    "success": true
   },
   "rtvslo": {
-   "checkedAt": "2026-11-29T01:38:25.011Z",
-   "success": true
-  },
-  "siol": {
-   "checkedAt": "2026-11-29T01:38:25.163Z",
+   "checkedAt": "2026-11-29T01:40:43.341Z",
    "success": true
   },
   "zurnal": {
-   "checkedAt": "2026-11-29T01:38:25.512Z",
+   "checkedAt": "2026-11-29T01:40:43.365Z",
+   "success": true
+  },
+  "siol": {
+   "checkedAt": "2026-11-29T01:40:43.808Z",
    "success": true
   },
   "hop": {
-   "checkedAt": "2026-11-29T01:38:26.068Z",
-   "success": true
-  },
-  "aljazeera": {
-   "checkedAt": "2026-11-29T01:38:26.399Z",
+   "checkedAt": "2026-11-29T01:40:44.108Z",
    "success": true
   },
   "guardian": {
@@ -1347,39 +1342,43 @@
    "success": false
   },
   "bbc": {
-   "checkedAt": "2026-11-29T01:38:26.477Z",
+   "checkedAt": "2026-11-29T01:40:44.192Z",
    "success": true
   },
   "nyt": {
-   "checkedAt": "2026-11-29T01:38:26.579Z",
+   "checkedAt": "2026-11-29T01:40:44.231Z",
    "success": true
   },
   "reuters": {
-   "checkedAt": "2026-11-29T01:38:26.778Z",
+   "checkedAt": "2026-11-29T01:40:44.883Z",
    "success": true
   },
-  "spiegel": {
-   "checkedAt": "2026-11-29T01:38:27.218Z",
+  "aljazeera": {
+   "checkedAt": "2026-11-29T01:40:45.073Z",
    "success": true
   },
   "bild": {
-   "checkedAt": "2026-11-29T01:38:27.416Z",
-   "success": true
-  },
-  "lemonde": {
-   "checkedAt": "2026-11-29T01:38:27.554Z",
-   "success": true
-  },
-  "rainews": {
-   "checkedAt": "2026-11-29T01:38:27.877Z",
+   "checkedAt": "2026-11-29T01:40:45.187Z",
    "success": true
   },
   "krone": {
-   "checkedAt": "2026-11-29T01:38:27.977Z",
+   "checkedAt": "2026-11-29T01:40:45.230Z",
+   "success": true
+  },
+  "lemonde": {
+   "checkedAt": "2026-11-29T01:40:45.330Z",
+   "success": true
+  },
+  "spiegel": {
+   "checkedAt": "2026-11-29T01:40:45.358Z",
+   "success": true
+  },
+  "rainews": {
+   "checkedAt": "2026-11-29T01:40:45.406Z",
    "success": true
   },
   "elpais": {
-   "checkedAt": "2026-11-29T01:38:29.949Z",
+   "checkedAt": "2026-11-29T01:40:46.340Z",
    "success": true
   }
  },
