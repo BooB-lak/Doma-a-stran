@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T05:30:55.530Z",
+ "generatedAt": "2026-11-29T05:32:28.389Z",
  "sources": {
   "siol": [
    {
@@ -975,6 +975,18 @@
   ],
   "krone": [
    {
+    "title": "Mieter kämpfen weiter - Nach über einem Jahr wieder Heizung und Warmwasser",
+    "link": "https://www.krone.at/4393713",
+    "image": "https://imgl.krone.at/scaled/4393718/va79d1d/full.jpg",
+    "date": 1795930259000
+   },
+   {
+    "title": "In Tirol geht‘s rund - Familienglück im XXL-Format: 13 Kinder, viel Liebe",
+    "link": "https://www.krone.at/4393759",
+    "image": "https://imgl.krone.at/scaled/4393765/v2cf35b/full.jpg",
+    "date": 1795930248000
+   },
+   {
     "title": "Gegen Parkzone - Mödlinger Geschäfte verhüllen Auslagen aus Protest",
     "link": "https://www.krone.at/4394235",
     "image": "https://imgl.krone.at/scaled/4394245/v88f0f7/full.jpg",
@@ -1043,20 +1055,6 @@
     "image": "https://imgl.krone.at/scaled/4393830/v65868a/full.jpg",
     "date": 1795926907000,
     "titleSl": "Svetovni pokal v smučanju v novicah – Moški veleslalom v Copper Mountainu od 18. ure NAPOVED"
-   },
-   {
-    "title": "Formel 1 im Ticker - Grand Prix von Katar: Das Rennen ab 17 Uhr LIVE",
-    "link": "https://www.krone.at/4393836",
-    "image": "https://imgl.krone.at/scaled/4393837/ved4f97/full.jpg",
-    "date": 1795926798000,
-    "titleSl": "Formula 1 v tekočem poročanju – Velika nagrada Katarja: Dirka V ŽIVO od 17. ure dalje"
-   },
-   {
-    "title": "Mittelfeldmann Mazurek - Diese Position spielt Salzburg-Diamant am liebsten",
-    "link": "https://www.krone.at/4394638",
-    "image": "https://imgl.krone.at/scaled/4394639/v7cef39/full.jpg",
-    "date": 1795926654000,
-    "titleSl": "Vezist Mazurek – to je položaj, na katerem Salzburg-Diamant najraje igra"
    }
   ],
   "rainews": [
@@ -1320,27 +1318,31 @@
  },
  "sourceStatus": {
   "24ur": {
-   "checkedAt": "2026-11-29T05:30:50.102Z",
+   "checkedAt": "2026-11-29T05:32:22.496Z",
    "success": true
   },
   "siol": {
-   "checkedAt": "2026-11-29T05:30:50.828Z",
+   "checkedAt": "2026-11-29T05:32:23.106Z",
    "success": true
   },
   "rtvslo": {
-   "checkedAt": "2026-11-29T05:30:50.940Z",
+   "checkedAt": "2026-11-29T05:32:23.396Z",
    "success": true
   },
   "zurnal": {
-   "checkedAt": "2026-11-29T05:30:51.016Z",
+   "checkedAt": "2026-11-29T05:32:23.608Z",
    "success": true
   },
   "hop": {
-   "checkedAt": "2026-11-29T05:30:51.792Z",
+   "checkedAt": "2026-11-29T05:32:24.179Z",
    "success": true
   },
   "nyt": {
-   "checkedAt": "2026-11-29T05:30:52.138Z",
+   "checkedAt": "2026-11-29T05:32:24.463Z",
+   "success": true
+  },
+  "bbc": {
+   "checkedAt": "2026-11-29T05:32:24.506Z",
    "success": true
   },
   "guardian": {
@@ -1348,39 +1350,35 @@
    "success": false
   },
   "aljazeera": {
-   "checkedAt": "2026-11-29T05:30:52.236Z",
+   "checkedAt": "2026-11-29T05:32:24.584Z",
    "success": true
   },
   "reuters": {
-   "checkedAt": "2026-11-29T05:30:52.502Z",
-   "success": true
-  },
-  "bbc": {
-   "checkedAt": "2026-11-29T05:30:54.176Z",
+   "checkedAt": "2026-11-29T05:32:24.883Z",
    "success": true
   },
   "spiegel": {
-   "checkedAt": "2026-11-29T05:30:54.671Z",
+   "checkedAt": "2026-11-29T05:32:25.470Z",
    "success": true
   },
   "bild": {
-   "checkedAt": "2026-11-29T05:30:54.832Z",
+   "checkedAt": "2026-11-29T05:32:25.517Z",
    "success": true
   },
   "lemonde": {
-   "checkedAt": "2026-11-29T05:30:55.053Z",
+   "checkedAt": "2026-11-29T05:32:25.698Z",
    "success": true
   },
   "rainews": {
-   "checkedAt": "2026-11-29T05:30:55.194Z",
+   "checkedAt": "2026-11-29T05:32:25.925Z",
    "success": true
   },
   "krone": {
-   "checkedAt": "2026-11-29T05:30:55.327Z",
+   "checkedAt": "2026-11-29T05:32:28.222Z",
    "success": true
   },
   "elpais": {
-   "checkedAt": "2026-11-29T05:30:55.529Z",
+   "checkedAt": "2026-11-29T05:32:28.388Z",
    "success": true
   }
  },
