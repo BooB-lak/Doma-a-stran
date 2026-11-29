@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T03:52:26.289Z",
+ "generatedAt": "2026-11-29T03:54:32.587Z",
  "sources": {
   "siol": [
    {
@@ -383,7 +383,7 @@
     "title": "Samsung Electronics gears up for debut of its first humanoid robot",
     "link": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/",
     "image": "https://cloudfront-us-east-2.images.arcpublishing.com/reuters/CZYKWUPOVNNNDCCUVL2NCDYYMM.jpg",
-    "date": 1795923112000,
+    "date": 1795923223000,
     "titleSl": "Samsung Electronics se pripravlja na predstavitev svojega prvega humanoidnega robota"
    },
    {
@@ -1061,6 +1061,13 @@
   ],
   "rainews": [
    {
+    "title": "Ballando con le Stelle, la vittoria di Bocchi-Pernice e lo sfogo di Ravagnani: \"Dopo cosa farò?\"",
+    "link": "https://www.rainews.it/articoli/2026/11/ballando-con-le-stelle-la-vittoria-di-bocchi-pernice-e-lo-sfogo-di-ravagnani-dopo-cosa-faro-82cf7278-3739-4603-9d7a-79a20e99f8d6.html",
+    "image": "https://www.rainews.it/dl/img/2026/11/28/1795906607961_.png",
+    "date": 1795924260000,
+    "titleSl": "Ballando con le Stelle, zmaga Bocchija in Pernice ter izbruh Ravagnanija: »Kaj bom počel potem?«"
+   },
+   {
     "title": "Alberto Ravagnani spiazza tutti a Ballando: \"Finito lo show non so che fare\"",
     "link": "https://www.rainews.it/video/2026/11/alberto-ravagnani-spiazza-tutti-a-ballando-finito-lo-show-non-so-che-fare-12f9e3e9-6ce0-4b16-a625-a4b0575c27e8.html",
     "image": "https://www.rainews.it/dl/img/2026/11/29/1795910057478_.png",
@@ -1136,13 +1143,6 @@
     "image": "https://www.rainews.it/dl/img/2026/11/29/1795912970311_.png",
     "date": 1795914780000,
     "titleSl": "Ples z zvezdami, točka Andyja Diaza in Gioie Giovanatti"
-   },
-   {
-    "title": "Terremoto di magnitudo 5.0 sulla costa vicino Los Angeles",
-    "link": "https://www.rainews.it/articoli/2026/11/terremoto-di-magnitudo-50-sulla-costa-vicino-los-angeles-e7c7c5a6-521b-4784-96e6-e733672874b8.html",
-    "image": "https://www.rainews.it/dl/img/2026/11/28/1795891589154_Screenshot__alle_..onde.jpg",
-    "date": 1795914660000,
-    "titleSl": "Potres z magnitudo 5,0 na obali v bližini Los Angelesa"
    }
   ],
   "lemonde": [
@@ -1319,27 +1319,31 @@
  },
  "sourceStatus": {
   "24ur": {
-   "checkedAt": "2026-11-29T03:52:20.975Z",
+   "checkedAt": "2026-11-29T03:54:24.623Z",
    "success": true
   },
   "siol": {
-   "checkedAt": "2026-11-29T03:52:21.532Z",
+   "checkedAt": "2026-11-29T03:54:25.250Z",
    "success": true
   },
   "rtvslo": {
-   "checkedAt": "2026-11-29T03:52:21.685Z",
-   "success": true
-  },
-  "zurnal": {
-   "checkedAt": "2026-11-29T03:52:22.128Z",
+   "checkedAt": "2026-11-29T03:54:25.304Z",
    "success": true
   },
   "hop": {
-   "checkedAt": "2026-11-29T03:52:22.549Z",
+   "checkedAt": "2026-11-29T03:54:26.277Z",
+   "success": true
+  },
+  "zurnal": {
+   "checkedAt": "2026-11-29T03:54:26.401Z",
    "success": true
   },
   "nyt": {
-   "checkedAt": "2026-11-29T03:52:22.740Z",
+   "checkedAt": "2026-11-29T03:54:26.809Z",
+   "success": true
+  },
+  "aljazeera": {
+   "checkedAt": "2026-11-29T03:54:26.893Z",
    "success": true
   },
   "guardian": {
@@ -1347,39 +1351,35 @@
    "success": false
   },
   "bbc": {
-   "checkedAt": "2026-11-29T03:52:22.839Z",
-   "success": true
-  },
-  "aljazeera": {
-   "checkedAt": "2026-11-29T03:52:22.915Z",
+   "checkedAt": "2026-11-29T03:54:27.099Z",
    "success": true
   },
   "reuters": {
-   "checkedAt": "2026-11-29T03:52:23.340Z",
-   "success": true
-  },
-  "bild": {
-   "checkedAt": "2026-11-29T03:52:23.790Z",
+   "checkedAt": "2026-11-29T03:54:27.313Z",
    "success": true
   },
   "spiegel": {
-   "checkedAt": "2026-11-29T03:52:23.925Z",
+   "checkedAt": "2026-11-29T03:54:27.944Z",
+   "success": true
+  },
+  "bild": {
+   "checkedAt": "2026-11-29T03:54:28.085Z",
    "success": true
   },
   "lemonde": {
-   "checkedAt": "2026-11-29T03:52:24.237Z",
-   "success": true
-  },
-  "rainews": {
-   "checkedAt": "2026-11-29T03:52:24.249Z",
+   "checkedAt": "2026-11-29T03:54:28.378Z",
    "success": true
   },
   "krone": {
-   "checkedAt": "2026-11-29T03:52:24.602Z",
+   "checkedAt": "2026-11-29T03:54:28.710Z",
+   "success": true
+  },
+  "rainews": {
+   "checkedAt": "2026-11-29T03:54:30.492Z",
    "success": true
   },
   "elpais": {
-   "checkedAt": "2026-11-29T03:52:26.289Z",
+   "checkedAt": "2026-11-29T03:54:32.585Z",
    "success": true
   }
  },
