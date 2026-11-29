@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T05:52:29.265Z",
+ "generatedAt": "2026-11-29T05:54:34.205Z",
  "sources": {
   "siol": [
    {
@@ -634,7 +634,8 @@
     "title": "Swiss vote on easing arms export rules amid debate over neutrality",
     "link": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality?traffic_source=rss",
     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-19T083816Z_883065645_RC2DQOAMHBV4_RTRMADP_3_SWISS-POLITICS-1795927746.jpg?resize=1920%2C1440",
-    "date": 1795931052000
+    "date": 1795931052000,
+    "titleSl": "Švicarji bodo glasovali o omilitvi pravil o izvozu orožja sredi razprave o nevtralnosti"
    },
    {
     "title": "Spain votes as far right eyes first government role in half a century",
@@ -888,10 +889,18 @@
   ],
   "bild": [
    {
+    "title": "Zweitligist schreibt Geschichte - Dynamo-Wahnsinn in der Nachspielzeit",
+    "link": "https://www.bild.de/sport/fussball/dynamo-dresden-historischer-wahnsinn-in-der-nachspielzeit-6b0afc11741a4ef94784b8bd",
+    "image": "https://images.bild.de/6b0afc11741a4ef94784b8bd/8b9971bc1172032524c8156304d0044e,715cd45?w=1280",
+    "date": 1795931583000,
+    "titleSl": "Drugoligaš piše zgodovino – norost v Dinamu v sodnikovem dodatku"
+   },
+   {
     "title": "Neue Frau, neuer Spruch - Sarah Thonig startet bei den „Rosenheim-Cops“",
     "link": "https://www.bild.de/unterhaltung/stars-und-leute/sarah-thonig-uebernimmt-bei-den-rosenheim-cops-6b04b69f39a3e8110f0e9624",
     "image": "https://images.bild.de/6b04b69f39a3e8110f0e9624/bde336e3a256f76cab6df94887e05a9c,d7890268?w=1280",
-    "date": 1795931438000
+    "date": 1795931438000,
+    "titleSl": "Nova ženska, nov slogan – Sarah Thonig se pridružuje ekipi »Policistov iz Rosenheima«"
    },
    {
     "title": "„Bares für Rares“ Highlight der Woche - Dieser Anhänger wurde für einen König gefertigt",
@@ -962,13 +971,6 @@
     "image": "https://images.bild.de/6b0b369c7df78695bac97337/7db69d8fb590da9a98566b6b649677b1,16826b49?w=1280",
     "date": 1795925043000,
     "titleSl": "Trener Schalkeja prikriva lastne napake – Čarobni Muslić je izgubil čarobno moč!"
-   },
-   {
-    "title": "Die grosse Wette - Fesseln die Kaulitz-Brüder die Jungen ans ZDF?",
-    "link": "https://www.bild.de/unterhaltung/stars-und-leute/wetten-dass-schaffen-es-die-kaulitz-brueder-die-jungen-ans-zdf-zu-fesseln-6b0afa06d6d8a1d6fd2ebac4",
-    "image": "https://images.bild.de/6b0afa06d6d8a1d6fd2ebac4/2f03ed94012cfd8a4fa6d7508e9b523d,3efaa43e?w=1280",
-    "date": 1795924616000,
-    "titleSl": "Velika stava – Ali bosta brata Kaulitz pritegnila mlade k ZDF-ju?"
    }
   ],
   "krone": [
@@ -976,13 +978,15 @@
     "title": "Bereit für 6. Dezember - Zu Besuch in der Schule der steirischen Nikoläuse",
     "link": "https://www.krone.at/4393920",
     "image": "https://imgl.krone.at/scaled/4393926/vd6dbb1/full.jpg",
-    "date": 1795931453000
+    "date": 1795931453000,
+    "titleSl": "Pripravljeni na 6. december – Obisk šole štajerskih Miklavžev"
    },
    {
     "title": "Im Alter von 85 - Beach-Boys-Mitgründer Mike Love gestorben",
     "link": "https://www.krone.at/4394805",
     "image": "https://imgl.krone.at/scaled/4394806/v753b63/full.jpg",
-    "date": 1795931446000
+    "date": 1795931446000,
+    "titleSl": "V starosti 85 let je umrl soustanovitelj skupine Beach Boys Mike Love"
    },
    {
     "title": "Was wussten Nachbarn? - Jahrelange Qual: Die gefolterten Kinder von Tür 1",
@@ -1316,27 +1320,27 @@
  },
  "sourceStatus": {
   "24ur": {
-   "checkedAt": "2026-11-29T05:52:24.950Z",
-   "success": true
-  },
-  "siol": {
-   "checkedAt": "2026-11-29T05:52:25.596Z",
+   "checkedAt": "2026-11-29T05:54:26.773Z",
    "success": true
   },
   "rtvslo": {
-   "checkedAt": "2026-11-29T05:52:25.704Z",
+   "checkedAt": "2026-11-29T05:54:27.609Z",
+   "success": true
+  },
+  "siol": {
+   "checkedAt": "2026-11-29T05:54:27.836Z",
    "success": true
   },
   "zurnal": {
-   "checkedAt": "2026-11-29T05:52:26.105Z",
+   "checkedAt": "2026-11-29T05:54:28.113Z",
    "success": true
   },
   "hop": {
-   "checkedAt": "2026-11-29T05:52:26.155Z",
+   "checkedAt": "2026-11-29T05:54:28.210Z",
    "success": true
   },
   "nyt": {
-   "checkedAt": "2026-11-29T05:52:26.187Z",
+   "checkedAt": "2026-11-29T05:54:28.276Z",
    "success": true
   },
   "guardian": {
@@ -1344,39 +1348,39 @@
    "success": false
   },
   "bbc": {
-   "checkedAt": "2026-11-29T05:52:26.201Z",
+   "checkedAt": "2026-11-29T05:54:28.388Z",
    "success": true
   },
   "reuters": {
-   "checkedAt": "2026-11-29T05:52:26.922Z",
+   "checkedAt": "2026-11-29T05:54:28.673Z",
    "success": true
   },
   "aljazeera": {
-   "checkedAt": "2026-11-29T05:52:27.234Z",
+   "checkedAt": "2026-11-29T05:54:30.312Z",
    "success": true
   },
   "lemonde": {
-   "checkedAt": "2026-11-29T05:52:27.371Z",
+   "checkedAt": "2026-11-29T05:54:30.447Z",
    "success": true
   },
   "spiegel": {
-   "checkedAt": "2026-11-29T05:52:27.484Z",
+   "checkedAt": "2026-11-29T05:54:30.808Z",
    "success": true
   },
   "rainews": {
-   "checkedAt": "2026-11-29T05:52:27.484Z",
+   "checkedAt": "2026-11-29T05:54:30.844Z",
    "success": true
   },
   "bild": {
-   "checkedAt": "2026-11-29T05:52:28.206Z",
+   "checkedAt": "2026-11-29T05:54:33.281Z",
    "success": true
   },
   "krone": {
-   "checkedAt": "2026-11-29T05:52:29.216Z",
+   "checkedAt": "2026-11-29T05:54:34.084Z",
    "success": true
   },
   "elpais": {
-   "checkedAt": "2026-11-29T05:52:29.264Z",
+   "checkedAt": "2026-11-29T05:54:34.204Z",
    "success": true
   }
  },
