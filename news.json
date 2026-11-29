@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T07:40:40.114Z",
+ "generatedAt": "2026-11-29T07:42:31.704Z",
  "sources": {
   "siol": [
    {
@@ -638,10 +638,11 @@
     "titleSl": "Somalijski ameriški voznik Uberja, ki je bil napaden v Minneapolisu, je umrl zaradi poškodb"
    },
    {
-    "title": "Alaves defeat Real Madrid 2-1 as Jude Bellingham is sent off in La Liga",
+    "title": "Real Madrid defeated by Alaves 2–1 as Jude Bellingham is sent off in La Liga",
     "link": "https://www.aljazeera.com/sports/2026/11/29/real-madrid-defeated-by-alaves-2-1-as-jude-bellingham-is-sent-off-in-la?traffic_source=rss",
     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0bc7983e8d8-1795934104.jpg?resize=1920%2C1339",
-    "date": 1795936407000
+    "date": 1795936407000,
+    "titleSl": "Real Madrid je izgubil proti Alavesu z 2 : 1, Jude Bellingham pa je bil izključen v La Ligi"
    },
    {
     "title": "Is there still hope for democracy in the Middle East?",
@@ -974,6 +975,13 @@
   ],
   "krone": [
    {
+    "title": "Muss diesmal teilen - „Lotto-Chico“ (45) hat schon wieder gewonnen",
+    "link": "https://www.krone.at/4393632",
+    "image": "https://imgl.krone.at/scaled/4393637/v3d3032/full.jpg",
+    "date": 1795938018000,
+    "titleSl": "Tokrat mora deliti – »Lotto-Chico« (45) je spet zmagal"
+   },
+   {
     "title": "Ansturm in Wien - Einkaufssamstag: „Mussten die Tiefgarage sperren“",
     "link": "https://www.krone.at/4394149",
     "image": "https://imgl.krone.at/scaled/4394150/vf5539a/full.jpg",
@@ -1049,13 +1057,6 @@
     "image": "https://imgl.krone.at/scaled/4394459/v347efa/full.jpg",
     "date": 1795935642000,
     "titleSl": "Začetek serije »Krone« – Piškoti, sveče in kič: Kaj imamo radi v adventnem času"
-   },
-   {
-    "title": "„Noch nie gesehen“ - Irre! Dieser „Flitzer“ ist mit Roller unterwegs",
-    "link": "https://www.krone.at/4394834",
-    "image": "https://imgl.krone.at/scaled/4394830/v296467/full.jpg",
-    "date": 1795935620000,
-    "titleSl": "»Noch nie gesehen« – Irre! Ta »flitzer« se vozi s skirojem"
    }
   ],
   "rainews": [
@@ -1319,23 +1320,27 @@
  },
  "sourceStatus": {
   "24ur": {
-   "checkedAt": "2026-11-29T07:40:37.458Z",
+   "checkedAt": "2026-11-29T07:42:24.288Z",
    "success": true
   },
   "rtvslo": {
-   "checkedAt": "2026-11-29T07:40:37.956Z",
-   "success": true
-  },
-  "zurnal": {
-   "checkedAt": "2026-11-29T07:40:38.047Z",
-   "success": true
-  },
-  "hop": {
-   "checkedAt": "2026-11-29T07:40:38.691Z",
+   "checkedAt": "2026-11-29T07:42:24.664Z",
    "success": true
   },
   "siol": {
-   "checkedAt": "2026-11-29T07:40:38.720Z",
+   "checkedAt": "2026-11-29T07:42:24.675Z",
+   "success": true
+  },
+  "hop": {
+   "checkedAt": "2026-11-29T07:42:25.488Z",
+   "success": true
+  },
+  "zurnal": {
+   "checkedAt": "2026-11-29T07:42:25.704Z",
+   "success": true
+  },
+  "nyt": {
+   "checkedAt": "2026-11-29T07:42:25.964Z",
    "success": true
   },
   "guardian": {
@@ -1343,43 +1348,39 @@
    "success": false
   },
   "bbc": {
-   "checkedAt": "2026-11-29T07:40:38.779Z",
-   "success": true
-  },
-  "nyt": {
-   "checkedAt": "2026-11-29T07:40:38.784Z",
+   "checkedAt": "2026-11-29T07:42:26.221Z",
    "success": true
   },
   "reuters": {
-   "checkedAt": "2026-11-29T07:40:39.499Z",
+   "checkedAt": "2026-11-29T07:42:26.390Z",
    "success": true
   },
   "aljazeera": {
-   "checkedAt": "2026-11-29T07:40:39.671Z",
-   "success": true
-  },
-  "lemonde": {
-   "checkedAt": "2026-11-29T07:40:39.737Z",
+   "checkedAt": "2026-11-29T07:42:27.933Z",
    "success": true
   },
   "bild": {
-   "checkedAt": "2026-11-29T07:40:39.775Z",
-   "success": true
-  },
-  "krone": {
-   "checkedAt": "2026-11-29T07:40:39.888Z",
+   "checkedAt": "2026-11-29T07:42:28.302Z",
    "success": true
   },
   "spiegel": {
-   "checkedAt": "2026-11-29T07:40:39.922Z",
+   "checkedAt": "2026-11-29T07:42:28.547Z",
+   "success": true
+  },
+  "lemonde": {
+   "checkedAt": "2026-11-29T07:42:28.914Z",
    "success": true
   },
   "rainews": {
-   "checkedAt": "2026-11-29T07:40:40.057Z",
+   "checkedAt": "2026-11-29T07:42:28.948Z",
+   "success": true
+  },
+  "krone": {
+   "checkedAt": "2026-11-29T07:42:31.530Z",
    "success": true
   },
   "elpais": {
-   "checkedAt": "2026-11-29T07:40:40.113Z",
+   "checkedAt": "2026-11-29T07:42:31.703Z",
    "success": true
   }
  },
