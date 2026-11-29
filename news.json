@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T06:54:26.971Z",
+ "generatedAt": "2026-11-29T06:56:28.582Z",
  "sources": {
   "siol": [
    {
@@ -77,6 +77,12 @@
   ],
   "24ur": [
    {
+    "title": "Houston po odmevnem skalpu le zmago za Dončićevimi Lakersi",
+    "link": "https://www.24ur.com/sport/kosarka/houston-po-skalpu-76ersov-le-zmago-do-lakersov.html",
+    "image": "https://images.24ur.com/media/images/213xX/Nov2026/e4fb797b3a27d844a96e_63686613.jpg?v=7348&fop=fp:0.48:0.43",
+    "date": 1795934740000
+   },
+   {
     "title": "Knez Albert spreminja pravila nasledstva: princesa Charlene z novo vlogo",
     "link": "https://www.24ur.com/novice/tujina/albert.html",
     "image": "https://images.24ur.com/media/images/213xX/Nov2026/ecf5a9af4e10ba9bce0e_63685907.jpg?v=5470&fop=fp:0.36:0.32",
@@ -141,12 +147,6 @@
     "link": "https://www.24ur.com/sport/kolesarstvo/tadej-pogacar-cetrtic-dobitnik-zlatega-kolesa.html",
     "image": "https://images.24ur.com/media/images/213xX/Nov2026/3a8d58a5e2c8e6440dc7_63686545.jpg?v=2ab4&fop=fp:0.37:0.41",
     "date": 1795894121000
-   },
-   {
-    "title": "Gradnja novega onkološkega inštituta naj bi trajala nekaj let",
-    "link": "https://www.24ur.com/novice/slovenija/gradnja-novega-onkoloskega-instituta-naj-bi-trajal-nekaj-let.html",
-    "image": "https://images.24ur.com/media/images/213xX/Feb2024/5d4361a2e8f643b85d0b_63192929.jpg?v=7297&fop=fp:0.49:0.40",
-    "date": 1795893718000
    }
   ],
   "rtvslo": [
@@ -545,6 +545,13 @@
   ],
   "bbc": [
    {
+    "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+    "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f571/live/48c622e0-eb7d-11f1-8cf6-ff91d893adb6.jpg",
+    "date": 1795935343000,
+    "titleSl": "Vodja agencije opozarja, da bi lahko ostra zima v Evropi povzročila »še višje« cene energije"
+   },
+   {
     "title": "Arsenal v Man City: The title showdown that probably doesn't matter",
     "link": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=RSS&at_campaign=rss",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fd3/live/6ef6dfc0-ea67-11f1-a828-d384c0290f6b.jpg",
@@ -557,13 +564,6 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff56/live/93a2e1a0-ea73-11f1-a828-d384c0290f6b.jpg",
     "date": 1795932503000,
     "titleSl": "Prihaja dan derbija, Liverpool pa je z Iraolo ponovno našel samozavest"
-   },
-   {
-    "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-    "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f571/live/48c622e0-eb7d-11f1-8cf6-ff91d893adb6.jpg",
-    "date": 1795932015000,
-    "titleSl": "Vodja agencije opozarja, da bi lahko ostra zima v Evropi povzročila »še višje« cene energije"
    },
    {
     "title": "The Beach Boys co-founder Mike Love dies aged 85",
@@ -1320,31 +1320,23 @@
  },
  "sourceStatus": {
   "24ur": {
-   "checkedAt": "2026-11-29T06:54:22.213Z",
-   "success": true
-  },
-  "rtvslo": {
-   "checkedAt": "2026-11-29T06:54:22.879Z",
+   "checkedAt": "2026-11-29T06:56:25.707Z",
    "success": true
   },
   "zurnal": {
-   "checkedAt": "2026-11-29T06:54:22.966Z",
+   "checkedAt": "2026-11-29T06:56:26.252Z",
    "success": true
   },
   "siol": {
-   "checkedAt": "2026-11-29T06:54:23.193Z",
+   "checkedAt": "2026-11-29T06:56:26.255Z",
+   "success": true
+  },
+  "rtvslo": {
+   "checkedAt": "2026-11-29T06:56:26.375Z",
    "success": true
   },
   "hop": {
-   "checkedAt": "2026-11-29T06:54:23.421Z",
-   "success": true
-  },
-  "nyt": {
-   "checkedAt": "2026-11-29T06:54:23.588Z",
-   "success": true
-  },
-  "aljazeera": {
-   "checkedAt": "2026-11-29T06:54:23.633Z",
+   "checkedAt": "2026-11-29T06:56:26.923Z",
    "success": true
   },
   "guardian": {
@@ -1352,35 +1344,43 @@
    "success": false
   },
   "bbc": {
-   "checkedAt": "2026-11-29T06:54:23.809Z",
+   "checkedAt": "2026-11-29T06:56:26.967Z",
+   "success": true
+  },
+  "nyt": {
+   "checkedAt": "2026-11-29T06:56:26.973Z",
+   "success": true
+  },
+  "aljazeera": {
+   "checkedAt": "2026-11-29T06:56:26.975Z",
    "success": true
   },
   "reuters": {
-   "checkedAt": "2026-11-29T06:54:24.475Z",
-   "success": true
-  },
-  "krone": {
-   "checkedAt": "2026-11-29T06:54:24.913Z",
-   "success": true
-  },
-  "spiegel": {
-   "checkedAt": "2026-11-29T06:54:25.076Z",
+   "checkedAt": "2026-11-29T06:56:27.664Z",
    "success": true
   },
   "lemonde": {
-   "checkedAt": "2026-11-29T06:54:25.241Z",
-   "success": true
-  },
-  "bild": {
-   "checkedAt": "2026-11-29T06:54:26.837Z",
+   "checkedAt": "2026-11-29T06:56:27.749Z",
    "success": true
   },
   "rainews": {
-   "checkedAt": "2026-11-29T06:54:26.897Z",
+   "checkedAt": "2026-11-29T06:56:27.923Z",
+   "success": true
+  },
+  "spiegel": {
+   "checkedAt": "2026-11-29T06:56:27.926Z",
+   "success": true
+  },
+  "krone": {
+   "checkedAt": "2026-11-29T06:56:28.441Z",
+   "success": true
+  },
+  "bild": {
+   "checkedAt": "2026-11-29T06:56:28.522Z",
    "success": true
   },
   "elpais": {
-   "checkedAt": "2026-11-29T06:54:26.970Z",
+   "checkedAt": "2026-11-29T06:56:28.581Z",
    "success": true
   }
  },
