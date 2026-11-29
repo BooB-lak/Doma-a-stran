@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T05:32:28.389Z",
+ "generatedAt": "2026-11-29T05:34:32.431Z",
  "sources": {
   "siol": [
    {
@@ -978,13 +978,15 @@
     "title": "Mieter kämpfen weiter - Nach über einem Jahr wieder Heizung und Warmwasser",
     "link": "https://www.krone.at/4393713",
     "image": "https://imgl.krone.at/scaled/4393718/va79d1d/full.jpg",
-    "date": 1795930259000
+    "date": 1795930259000,
+    "titleSl": "Najemniki se še naprej borijo – po več kot enem letu spet ogrevanje in topla voda"
    },
    {
     "title": "In Tirol geht‘s rund - Familienglück im XXL-Format: 13 Kinder, viel Liebe",
     "link": "https://www.krone.at/4393759",
     "image": "https://imgl.krone.at/scaled/4393765/v2cf35b/full.jpg",
-    "date": 1795930248000
+    "date": 1795930248000,
+    "titleSl": "V Tirolski se dogaja – družinska sreča v formatu XXL: 13 otrok, veliko ljubezni"
    },
    {
     "title": "Gegen Parkzone - Mödlinger Geschäfte verhüllen Auslagen aus Protest",
@@ -1231,6 +1233,13 @@
   ],
   "elpais": [
    {
+    "title": "Evita multas: la baliza V16 obligatoria y homologada por la DGT baja de precio por Black Friday",
+    "link": "https://elpais.com/escaparate/ofertas-y-descuentos/mejores-ofertas-black-friday-2026-baliza-coche.html",
+    "image": "https://imagenes.elpais.com/resizer/v2/24GPGK7GHZFWLLWD3YT33LV4YA.png?auth=4bce872f1dfb19107eefc5e7be3672ea085c3591293e2ba6278d3990e4629992",
+    "date": 1795930200000,
+    "titleSl": "Izognite se globam: obvezna svetilka V16, ki jo je odobrila DGT, je na črni petek cenejša"
+   },
+   {
     "title": "Los ‘smartwatch’ infantiles de SaveFamily que arrasan como regalo de Navidad están en oferta",
     "link": "https://elpais.com/escaparate/ofertas-y-descuentos/mejores-ofertas-black-friday-2026-relojes-inteligentes-savefamily-mediamarkt.html",
     "image": "https://imagenes.elpais.com/resizer/v2/L7XOMUL6K5HCZB67KJL463VWX4.png?auth=9906d3e4241648a3a8b043952a56a16cbe3298e285d0e097b3371a3c262e48ab",
@@ -1306,43 +1315,32 @@
     "image": "https://imagenes.elpais.com/resizer/v2/LNSUR3W4GVFAPJF6FSDD4UCM6I.jpg?auth=04ef440911cb831676c043cbfce6fccc2753eced8e8fb13268a625e7fe9d804a",
     "date": 1795926601000,
     "titleSl": "Pogled od zunaj: štirje dopisniki mednarodnih medijev analizirajo volilno vzdušje pred volitvami 29. novembra"
-   },
-   {
-    "title": "Huesca, una disputa voto a voto en la ciudad que más se parece a España",
-    "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/huesca-una-disputa-voto-a-voto-en-la-ciudad-que-mas-se-parece-a-espana.html",
-    "image": "https://imagenes.elpais.com/resizer/v2/GX77MQXW6JEXPAU5RXRIQOT5CU.jpg?auth=aceda8ba15d94703f149fc21c10d0724681f32e6f0a537290848e050ec444763&width=1200",
-    "date": 1795926601000,
-    "titleSl": "Huesca, glas za glasom v mestu, ki je najbolj podobno Španiji"
    }
   ]
  },
  "sourceStatus": {
   "24ur": {
-   "checkedAt": "2026-11-29T05:32:22.496Z",
+   "checkedAt": "2026-11-29T05:34:23.294Z",
    "success": true
   },
   "siol": {
-   "checkedAt": "2026-11-29T05:32:23.106Z",
-   "success": true
-  },
-  "rtvslo": {
-   "checkedAt": "2026-11-29T05:32:23.396Z",
+   "checkedAt": "2026-11-29T05:34:24.192Z",
    "success": true
   },
   "zurnal": {
-   "checkedAt": "2026-11-29T05:32:23.608Z",
+   "checkedAt": "2026-11-29T05:34:24.411Z",
+   "success": true
+  },
+  "rtvslo": {
+   "checkedAt": "2026-11-29T05:34:24.544Z",
    "success": true
   },
   "hop": {
-   "checkedAt": "2026-11-29T05:32:24.179Z",
+   "checkedAt": "2026-11-29T05:34:24.963Z",
    "success": true
   },
   "nyt": {
-   "checkedAt": "2026-11-29T05:32:24.463Z",
-   "success": true
-  },
-  "bbc": {
-   "checkedAt": "2026-11-29T05:32:24.506Z",
+   "checkedAt": "2026-11-29T05:34:25.128Z",
    "success": true
   },
   "guardian": {
@@ -1350,35 +1348,39 @@
    "success": false
   },
   "aljazeera": {
-   "checkedAt": "2026-11-29T05:32:24.584Z",
+   "checkedAt": "2026-11-29T05:34:25.239Z",
    "success": true
   },
   "reuters": {
-   "checkedAt": "2026-11-29T05:32:24.883Z",
+   "checkedAt": "2026-11-29T05:34:25.377Z",
+   "success": true
+  },
+  "bbc": {
+   "checkedAt": "2026-11-29T05:34:25.409Z",
    "success": true
   },
   "spiegel": {
-   "checkedAt": "2026-11-29T05:32:25.470Z",
-   "success": true
-  },
-  "bild": {
-   "checkedAt": "2026-11-29T05:32:25.517Z",
+   "checkedAt": "2026-11-29T05:34:26.126Z",
    "success": true
   },
   "lemonde": {
-   "checkedAt": "2026-11-29T05:32:25.698Z",
+   "checkedAt": "2026-11-29T05:34:26.140Z",
+   "success": true
+  },
+  "bild": {
+   "checkedAt": "2026-11-29T05:34:26.255Z",
    "success": true
   },
   "rainews": {
-   "checkedAt": "2026-11-29T05:32:25.925Z",
+   "checkedAt": "2026-11-29T05:34:26.267Z",
    "success": true
   },
   "krone": {
-   "checkedAt": "2026-11-29T05:32:28.222Z",
+   "checkedAt": "2026-11-29T05:34:30.035Z",
    "success": true
   },
   "elpais": {
-   "checkedAt": "2026-11-29T05:32:28.388Z",
+   "checkedAt": "2026-11-29T05:34:32.430Z",
    "success": true
   }
  },
