@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T02:24:30.031Z",
+ "generatedAt": "2026-11-29T02:26:28.126Z",
  "sources": {
   "siol": [
    {
@@ -1061,6 +1061,13 @@
   ],
   "rainews": [
    {
+    "title": "Ballando con le Stelle, il tango Argentino di Alessandro Matri e Giada Lini",
+    "link": "https://www.rainews.it/video/2026/11/ballando-con-le-stelle-il-tango-argentino-di-alessandro-matri-e-giada-lini-05a26cd8-ebeb-42eb-bd5d-baf231eaddd7.html",
+    "image": "https://www.rainews.it/dl/img/2026/11/29/1795911773633_.png",
+    "date": 1795919100000,
+    "titleSl": "Ballando con le Stelle, argentinski tango Alessandra Matrija in Giade Lini"
+   },
+   {
     "title": "Ballando con le Stelle, Roberta Bruzzone: \"Si torna sempre sul luogo del delitto\"",
     "link": "https://www.rainews.it/video/2026/11/ballando-con-le-stelle-roberta-bruzzone-si-torna-sempre-sul-luogo-del-delitto-8bba753c-b8d5-4349-8f65-c6452f2a71a4.html",
     "image": "https://www.rainews.it/dl/img/2026/11/29/1795911954571_.png",
@@ -1136,13 +1143,6 @@
     "image": "https://www.rainews.it/dl/img/2026/11/29/1795910653718_son_mostra_Marilyn.transferframe.jpeg",
     "date": 1795913040000,
     "titleSl": "Norma Jeane oltre la diva, v Parmi razstava, ki Marilyn osvobaja klišejev"
-   },
-   {
-    "title": "TG2 Achab Libri del 29/11/2026",
-    "link": "https://www.rainews.it/rubriche/tg2achablibri/video/2026/11/TG2-Achab-Libri-del-29112026-8e6e1d57-be51-47aa-a6ae-1cb76fdd4cfd.html",
-    "image": "https://www.rainews.it/dl/components/img/tappo-rainews.png",
-    "date": 1795912762000,
-    "titleSl": "TG2 Achab Libri z dne 29. 11. 2026"
    }
   ],
   "lemonde": [
@@ -1319,27 +1319,31 @@
  },
  "sourceStatus": {
   "24ur": {
-   "checkedAt": "2026-11-29T02:24:24.546Z",
+   "checkedAt": "2026-11-29T02:26:22.381Z",
    "success": true
   },
   "rtvslo": {
-   "checkedAt": "2026-11-29T02:24:25.479Z",
-   "success": true
-  },
-  "zurnal": {
-   "checkedAt": "2026-11-29T02:24:25.857Z",
+   "checkedAt": "2026-11-29T02:26:23.090Z",
    "success": true
   },
   "siol": {
-   "checkedAt": "2026-11-29T02:24:25.870Z",
+   "checkedAt": "2026-11-29T02:26:23.222Z",
+   "success": true
+  },
+  "zurnal": {
+   "checkedAt": "2026-11-29T02:26:23.225Z",
    "success": true
   },
   "hop": {
-   "checkedAt": "2026-11-29T02:24:26.300Z",
+   "checkedAt": "2026-11-29T02:26:23.433Z",
    "success": true
   },
   "nyt": {
-   "checkedAt": "2026-11-29T02:24:26.423Z",
+   "checkedAt": "2026-11-29T02:26:23.611Z",
+   "success": true
+  },
+  "aljazeera": {
+   "checkedAt": "2026-11-29T02:26:23.714Z",
    "success": true
   },
   "guardian": {
@@ -1347,39 +1351,35 @@
    "success": false
   },
   "bbc": {
-   "checkedAt": "2026-11-29T02:24:26.429Z",
-   "success": true
-  },
-  "aljazeera": {
-   "checkedAt": "2026-11-29T02:24:26.481Z",
+   "checkedAt": "2026-11-29T02:26:23.851Z",
    "success": true
   },
   "reuters": {
-   "checkedAt": "2026-11-29T02:24:26.690Z",
+   "checkedAt": "2026-11-29T02:26:24.232Z",
    "success": true
   },
   "bild": {
-   "checkedAt": "2026-11-29T02:24:27.214Z",
-   "success": true
-  },
-  "spiegel": {
-   "checkedAt": "2026-11-29T02:24:27.288Z",
-   "success": true
-  },
-  "lemonde": {
-   "checkedAt": "2026-11-29T02:24:27.457Z",
-   "success": true
-  },
-  "rainews": {
-   "checkedAt": "2026-11-29T02:24:27.598Z",
+   "checkedAt": "2026-11-29T02:26:24.683Z",
    "success": true
   },
   "krone": {
-   "checkedAt": "2026-11-29T02:24:28.260Z",
+   "checkedAt": "2026-11-29T02:26:24.761Z",
+   "success": true
+  },
+  "spiegel": {
+   "checkedAt": "2026-11-29T02:26:24.840Z",
+   "success": true
+  },
+  "lemonde": {
+   "checkedAt": "2026-11-29T02:26:25.100Z",
+   "success": true
+  },
+  "rainews": {
+   "checkedAt": "2026-11-29T02:26:26.761Z",
    "success": true
   },
   "elpais": {
-   "checkedAt": "2026-11-29T02:24:30.030Z",
+   "checkedAt": "2026-11-29T02:26:28.124Z",
    "success": true
   }
  },
