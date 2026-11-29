@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T01:52:33.016Z",
+ "generatedAt": "2026-11-29T01:54:27.765Z",
  "sources": {
   "siol": [
    {
@@ -631,6 +631,13 @@
   ],
   "aljazeera": [
    {
+    "title": "Police officer set on fire during Albania protests",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-29-at-01.43.28-1795916695.png?resize=1200%2C675",
+    "date": 1795916877000,
+    "titleSl": "Med protesti v Albaniji so policista zažgali"
+   },
+   {
     "title": "Electric scooter interrupts Polish football match",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match?traffic_source=rss",
     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/wide-thumb-pitch-invader-1795915862.png?resize=1920%2C1080&quality=80",
@@ -706,13 +713,6 @@
     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-21.55.48-1795903043.png?resize=1200%2C675",
     "date": 1795903222000,
     "titleSl": "Poročevalka ZN Albanesejeva je po sagi v Kostariki prispela v Mehiko"
-   },
-   {
-    "title": "Two people die as hundreds of migrants reach Greek islands in 48 hours",
-    "link": "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0b319c-1795895708.jpg?resize=1920%2C1440",
-    "date": 1795901647000,
-    "titleSl": "Dve osebi sta umrli, ko je na grške otoke v 48 urah prispelo več sto migrantov"
    }
   ],
   "guardian": [
@@ -1319,23 +1319,27 @@
  },
  "sourceStatus": {
   "24ur": {
-   "checkedAt": "2026-11-29T01:52:24.640Z",
+   "checkedAt": "2026-11-29T01:54:21.883Z",
    "success": true
   },
   "siol": {
-   "checkedAt": "2026-11-29T01:52:25.420Z",
+   "checkedAt": "2026-11-29T01:54:22.515Z",
    "success": true
   },
   "rtvslo": {
-   "checkedAt": "2026-11-29T01:52:25.585Z",
+   "checkedAt": "2026-11-29T01:54:22.639Z",
    "success": true
   },
   "zurnal": {
-   "checkedAt": "2026-11-29T01:52:25.876Z",
+   "checkedAt": "2026-11-29T01:54:22.834Z",
    "success": true
   },
   "hop": {
-   "checkedAt": "2026-11-29T01:52:26.389Z",
+   "checkedAt": "2026-11-29T01:54:23.401Z",
+   "success": true
+  },
+  "nyt": {
+   "checkedAt": "2026-11-29T01:54:23.686Z",
    "success": true
   },
   "guardian": {
@@ -1343,43 +1347,39 @@
    "success": false
   },
   "bbc": {
-   "checkedAt": "2026-11-29T01:52:27.006Z",
-   "success": true
-  },
-  "aljazeera": {
-   "checkedAt": "2026-11-29T01:52:27.052Z",
-   "success": true
-  },
-  "nyt": {
-   "checkedAt": "2026-11-29T01:52:27.107Z",
+   "checkedAt": "2026-11-29T01:54:23.764Z",
    "success": true
   },
   "reuters": {
-   "checkedAt": "2026-11-29T01:52:27.216Z",
+   "checkedAt": "2026-11-29T01:54:24.119Z",
+   "success": true
+  },
+  "aljazeera": {
+   "checkedAt": "2026-11-29T01:54:25.379Z",
    "success": true
   },
   "bild": {
-   "checkedAt": "2026-11-29T01:52:27.679Z",
+   "checkedAt": "2026-11-29T01:54:25.603Z",
    "success": true
   },
   "spiegel": {
-   "checkedAt": "2026-11-29T01:52:28.077Z",
-   "success": true
-  },
-  "krone": {
-   "checkedAt": "2026-11-29T01:52:28.921Z",
-   "success": true
-  },
-  "lemonde": {
-   "checkedAt": "2026-11-29T01:52:29.849Z",
+   "checkedAt": "2026-11-29T01:54:25.919Z",
    "success": true
   },
   "rainews": {
-   "checkedAt": "2026-11-29T01:52:31.525Z",
+   "checkedAt": "2026-11-29T01:54:26.348Z",
+   "success": true
+  },
+  "lemonde": {
+   "checkedAt": "2026-11-29T01:54:26.410Z",
+   "success": true
+  },
+  "krone": {
+   "checkedAt": "2026-11-29T01:54:26.516Z",
    "success": true
   },
   "elpais": {
-   "checkedAt": "2026-11-29T01:52:33.015Z",
+   "checkedAt": "2026-11-29T01:54:27.764Z",
    "success": true
   }
  },
