@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T04:28:28.929Z",
+ "generatedAt": "2026-11-29T04:30:55.198Z",
  "sources": {
   "siol": [
    {
@@ -803,6 +803,20 @@
   ],
   "spiegel": [
    {
+    "title": "Sex: Würde ich mit einem Mann schlafen, dessen Weltbild ich verabscheue?",
+    "link": "https://www.spiegel.de/partnerschaft/sex-wuerde-ich-mit-einem-mann-schlafen-dessen-weltbild-ich-verabscheue-a-23d33c03-af5a-4d01-950c-dc1a18da8da6#ref=rss",
+    "image": "https://cdn.prod.www.spiegel.de/images/5cd23b5b-36e0-4751-a476-a9d9de332784_w520_r2.08_fpx39_fpy41.jpg",
+    "date": 1795926600000,
+    "titleSl": "Spolnost: Ali bi spala z moškim, katerega pogled na svet preziram?"
+   },
+   {
+    "title": "Sex-Clubs: Wie ein Paar im Swingerclub seine Wünsche auslebt",
+    "link": "https://www.spiegel.de/partnerschaft/sex-clubs-wie-ein-paar-im-swingerclub-seine-wuensche-auslebt-a-e32775dc-3493-47e9-b287-b9573339d74d#ref=rss",
+    "image": "https://cdn.prod.www.spiegel.de/images/f9c7032b-c564-4541-b754-7d94b6d92d68_w520_r2.08_fpx42_fpy40.jpg",
+    "date": 1795926600000,
+    "titleSl": "Seks klubi: Kako par v svingerskem klubu uresničuje svoje želje"
+   },
+   {
     "title": "Niedersachsen: Ministerpräsident Olaf Lies attackiert VW im Tarifstreit",
     "link": "https://www.spiegel.de/wirtschaft/unternehmen/niedersachsen-ministerpraesident-olaf-lies-attackiert-vw-im-tarifstreit-a-375a7cc4-7263-474c-bfab-fe73106ba850#ref=rss",
     "image": "https://cdn.prod.www.spiegel.de/images/02bd8d65-9e20-4141-a57f-155bdfb8fcdc_w520_r2.08_fpx66.67_fpy50.jpg",
@@ -871,20 +885,6 @@
     "image": "https://cdn.prod.www.spiegel.de/images/127db0fb-8832-46f0-814d-aac8dcbb7d10_w520_r2.08_fpx54_fpy50.jpg",
     "date": 1795901400000,
     "titleSl": "Gruzija: Deset tisoče ljudi protestira za približevanje EU"
-   },
-   {
-    "title": "Mahmoud Abbas: Acht Staaten fordern Palästinenserwahl bis Ende März",
-    "link": "https://www.spiegel.de/ausland/mahmoud-abbas-acht-staaten-fordern-palaestinenserwahl-bis-ende-maerz-a-275c215b-1f4f-4227-a1a8-0a75867aef44#ref=rss",
-    "image": "https://cdn.prod.www.spiegel.de/images/da7bb3b7-0883-4aa1-a68a-4d8c19cce53f_w520_r2.08_fpx50_fpy41.jpg",
-    "date": 1795900320000,
-    "titleSl": "Mahmud Abas: Osem držav poziva k palestinskim volitvam do konca marca"
-   },
-   {
-    "title": "Katy Perry und Justin Trudeau gönnen sich 100.000-Dollar-Luxus-Trip im Orient-Express",
-    "link": "https://www.spiegel.de/panorama/leute/katy-perry-und-justin-trudeau-goennen-sich-100-000-dollar-luxus-trip-im-orient-express-a-5b2a6ec0-8145-4f10-9a2f-e0b4915a1a10#ref=rss",
-    "image": "https://cdn.prod.www.spiegel.de/images/0be44698-6a12-4775-b67c-056d64905f37_w520_r2.08_fpx52_fpy51.jpg",
-    "date": 1795897860000,
-    "titleSl": "Katy Perry in Justin Trudeau si privoščita razkošno potovanje z Orient Expressom v vrednosti 100.000 dolarjev"
    }
   ],
   "bild": [
@@ -1319,27 +1319,31 @@
  },
  "sourceStatus": {
   "24ur": {
-   "checkedAt": "2026-11-29T04:28:21.990Z",
-   "success": true
-  },
-  "siol": {
-   "checkedAt": "2026-11-29T04:28:22.566Z",
+   "checkedAt": "2026-11-29T04:30:48.171Z",
    "success": true
   },
   "rtvslo": {
-   "checkedAt": "2026-11-29T04:28:22.577Z",
+   "checkedAt": "2026-11-29T04:30:48.839Z",
    "success": true
   },
   "zurnal": {
-   "checkedAt": "2026-11-29T04:28:22.900Z",
+   "checkedAt": "2026-11-29T04:30:48.973Z",
+   "success": true
+  },
+  "siol": {
+   "checkedAt": "2026-11-29T04:30:48.976Z",
    "success": true
   },
   "hop": {
-   "checkedAt": "2026-11-29T04:28:23.382Z",
+   "checkedAt": "2026-11-29T04:30:49.557Z",
    "success": true
   },
   "nyt": {
-   "checkedAt": "2026-11-29T04:28:23.592Z",
+   "checkedAt": "2026-11-29T04:30:49.797Z",
+   "success": true
+  },
+  "aljazeera": {
+   "checkedAt": "2026-11-29T04:30:49.872Z",
    "success": true
   },
   "guardian": {
@@ -1347,39 +1351,35 @@
    "success": false
   },
   "bbc": {
-   "checkedAt": "2026-11-29T04:28:23.869Z",
+   "checkedAt": "2026-11-29T04:30:50.037Z",
    "success": true
   },
   "reuters": {
-   "checkedAt": "2026-11-29T04:28:24.171Z",
-   "success": true
-  },
-  "aljazeera": {
-   "checkedAt": "2026-11-29T04:28:25.417Z",
-   "success": true
-  },
-  "spiegel": {
-   "checkedAt": "2026-11-29T04:28:25.839Z",
-   "success": true
-  },
-  "lemonde": {
-   "checkedAt": "2026-11-29T04:28:26.201Z",
-   "success": true
-  },
-  "rainews": {
-   "checkedAt": "2026-11-29T04:28:26.292Z",
-   "success": true
-  },
-  "krone": {
-   "checkedAt": "2026-11-29T04:28:26.928Z",
+   "checkedAt": "2026-11-29T04:30:50.361Z",
    "success": true
   },
   "bild": {
-   "checkedAt": "2026-11-29T04:28:27.559Z",
+   "checkedAt": "2026-11-29T04:30:50.637Z",
+   "success": true
+  },
+  "krone": {
+   "checkedAt": "2026-11-29T04:30:50.897Z",
+   "success": true
+  },
+  "lemonde": {
+   "checkedAt": "2026-11-29T04:30:51.115Z",
+   "success": true
+  },
+  "rainews": {
+   "checkedAt": "2026-11-29T04:30:51.120Z",
+   "success": true
+  },
+  "spiegel": {
+   "checkedAt": "2026-11-29T04:30:53.938Z",
    "success": true
   },
   "elpais": {
-   "checkedAt": "2026-11-29T04:28:28.928Z",
+   "checkedAt": "2026-11-29T04:30:55.197Z",
    "success": true
   }
  },
