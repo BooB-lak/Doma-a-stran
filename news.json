@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T03:44:30.561Z",
+ "generatedAt": "2026-11-29T03:46:29.042Z",
  "sources": {
   "siol": [
    {
@@ -889,6 +889,13 @@
   ],
   "bild": [
    {
+    "title": "Polizei befürchtet Terroranschlag - Weihnachtsmarkt-Verbot für Islamisten-Brüder",
+    "link": "https://www.bild.de/regional/nordrhein-westfalen/terroranschlag-befuerchtet-weihnachtsmarkt-verbot-fuer-islamisten-brueder-6b07f6de0307d967a6b529d2",
+    "image": "https://images.bild.de/6b07f6de0307d967a6b529d2/438fb5767efe6c334fca232f42cff28c,23fc42a1?w=1280",
+    "date": 1795923864000,
+    "titleSl": "Policija se boji terorističnega napada – prepoved obiska božične tržnice za brate islamiste"
+   },
+   {
     "title": "Stärke 5,0 - Erdbeben erschüttert Los Angeles",
     "link": "https://www.bild.de/news/ausland/staerke-5-0-erdbeben-erschuettert-los-angeles-6b0b2f9940c21e9826f59304",
     "image": "https://images.bild.de/6b0b2f9940c21e9826f59304/036bf28aa9f643f91b9a5750605946c7,688f1485?w=1280",
@@ -964,13 +971,6 @@
     "image": "https://images.bild.de/6b0b46a7741a4ef94784bda1/6adcced10965424325badcad8b3b7638,686c13b4?w=1280",
     "date": 1795905696000,
     "titleSl": "Sporočilo pozno zvečer – Union je odpustil trenerja!"
-   },
-   {
-    "title": "Polizeieinsatz in München - 10.000 Fans stürmen Harry-Potter-Weihnachtsmarkt",
-    "link": "https://www.bild.de/regional/muenchen/harry-potter-weihnachtsmarkt-polizei-stoppt-massenansturm-6b0b296c741a4ef94784bc17",
-    "image": "https://images.bild.de/6b0b296c741a4ef94784bc17/653c76126013d0e97b96d74778c7401d,674c1584?w=1280",
-    "date": 1795905508000,
-    "titleSl": "Policijska intervencija v Münchnu – 10.000 občudovalcev je vdrlo na božični sejem Harryja Potterja"
    }
   ],
   "krone": [
@@ -1319,27 +1319,31 @@
  },
  "sourceStatus": {
   "24ur": {
-   "checkedAt": "2026-11-29T03:44:24.482Z",
+   "checkedAt": "2026-11-29T03:46:22.465Z",
    "success": true
   },
   "siol": {
-   "checkedAt": "2026-11-29T03:44:25.436Z",
+   "checkedAt": "2026-11-29T03:46:23.043Z",
    "success": true
   },
   "rtvslo": {
-   "checkedAt": "2026-11-29T03:44:25.746Z",
+   "checkedAt": "2026-11-29T03:46:23.201Z",
    "success": true
   },
   "zurnal": {
-   "checkedAt": "2026-11-29T03:44:25.782Z",
+   "checkedAt": "2026-11-29T03:46:23.275Z",
    "success": true
   },
   "hop": {
-   "checkedAt": "2026-11-29T03:44:26.110Z",
+   "checkedAt": "2026-11-29T03:46:23.934Z",
    "success": true
   },
   "nyt": {
-   "checkedAt": "2026-11-29T03:44:26.403Z",
+   "checkedAt": "2026-11-29T03:46:24.124Z",
+   "success": true
+  },
+  "aljazeera": {
+   "checkedAt": "2026-11-29T03:46:24.214Z",
    "success": true
   },
   "guardian": {
@@ -1347,39 +1351,35 @@
    "success": false
   },
   "bbc": {
-   "checkedAt": "2026-11-29T03:44:26.538Z",
-   "success": true
-  },
-  "aljazeera": {
-   "checkedAt": "2026-11-29T03:44:26.575Z",
+   "checkedAt": "2026-11-29T03:46:24.476Z",
    "success": true
   },
   "reuters": {
-   "checkedAt": "2026-11-29T03:44:26.609Z",
-   "success": true
-  },
-  "bild": {
-   "checkedAt": "2026-11-29T03:44:27.160Z",
+   "checkedAt": "2026-11-29T03:46:24.652Z",
    "success": true
   },
   "spiegel": {
-   "checkedAt": "2026-11-29T03:44:27.176Z",
+   "checkedAt": "2026-11-29T03:46:25.249Z",
    "success": true
   },
   "lemonde": {
-   "checkedAt": "2026-11-29T03:44:27.370Z",
+   "checkedAt": "2026-11-29T03:46:25.476Z",
    "success": true
   },
   "rainews": {
-   "checkedAt": "2026-11-29T03:44:27.728Z",
+   "checkedAt": "2026-11-29T03:46:25.640Z",
    "success": true
   },
   "krone": {
-   "checkedAt": "2026-11-29T03:44:28.506Z",
+   "checkedAt": "2026-11-29T03:46:26.065Z",
+   "success": true
+  },
+  "bild": {
+   "checkedAt": "2026-11-29T03:46:27.377Z",
    "success": true
   },
   "elpais": {
-   "checkedAt": "2026-11-29T03:44:30.560Z",
+   "checkedAt": "2026-11-29T03:46:29.041Z",
    "success": true
   }
  },
