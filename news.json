@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T01:16:31.804Z",
+ "generatedAt": "2026-11-29T01:18:32.772Z",
  "sources": {
   "siol": [
    {
@@ -373,6 +373,20 @@
   ],
   "reuters": [
    {
+    "title": "Report: Mets extend Carson Benge for 8 years, $130M",
+    "link": "https://www.reuters.com/sports/report-mets-extend-carson-benge-8-years-130m--flm-2026-11-29/",
+    "image": "https://cloudfront-us-east-2.images.arcpublishing.com/reuters/OSQG3IW2L5MBHGYTSDCSGAQJGA.jpg",
+    "date": 1795914431000,
+    "titleSl": "Poročilo: Mets so podaljšali pogodbo s Carsonom Bengom za 8 let in 130 milijonov dolarjev"
+   },
+   {
+    "title": "Brazil police arrest former Banco Master CEO, sources say",
+    "link": "https://www.reuters.com/business/finance/brazil-police-arrest-former-banco-master-ceo-sources-say-2026-11-29/",
+    "image": "",
+    "date": 1795914401000,
+    "titleSl": "Po navedbah virov je brazilska policija aretirala nekdanjega izvršnega direktorja banke Banco Master"
+   },
+   {
     "title": "Magic roll over Wizards after losing previous two meetings",
     "link": "https://www.reuters.com/sports/basketball/magic-roll-over-wizards-after-losing-previous-two-meetings--flm-2026-11-29/",
     "image": "https://cloudfront-us-east-2.images.arcpublishing.com/reuters/C3JQIB6AZVLOTJNNJP3MOPP35U.jpg",
@@ -392,6 +406,13 @@
     "image": "",
     "date": 1795912605000,
     "titleSl": "Golden Knights so premagali Canadiens, ki se borijo za obstanek"
+   },
+   {
+    "title": "Iran used Starlink in attacks on US forces: report",
+    "link": "https://www.reuters.com/business/media-telecom/iran-used-starlink-attacks-us-forces-washington-post-reports-2026-11-28/",
+    "image": "https://cloudfront-us-east-2.images.arcpublishing.com/reuters/4MESALPFOBPBHFQORO6LIRTYKQ.jpg",
+    "date": 1795912300000,
+    "titleSl": "Iran je pri napadih na ameriške sile uporabil sistem Starlink: poročilo"
    },
    {
     "title": "India 206-8 in reply to New Zealand's 356 at lunch on day three of second test",
@@ -434,27 +455,6 @@
     "image": "https://cloudfront-us-east-2.images.arcpublishing.com/reuters/3FHMP3GWINKH3NJMD4PVMDO7AM.jpg",
     "date": 1795908853000,
     "titleSl": "Junak z Bondi Beacha je prejel najvišje avstralsko odlikovanje za hrabrost"
-   },
-   {
-    "title": "Iran used Starlink in attacks on US forces, Washington Post reports",
-    "link": "https://www.reuters.com/business/media-telecom/iran-used-starlink-attacks-us-forces-washington-post-reports-2026-11-28/",
-    "image": "https://cloudfront-us-east-2.images.arcpublishing.com/reuters/4MESALPFOBPBHFQORO6LIRTYKQ.jpg",
-    "date": 1795908668000,
-    "titleSl": "Iran je uporabil Starlink pri napadih na ameriške sile, poroča Washington Post"
-   },
-   {
-    "title": "Report: Blue Jays, Adrian Morejon agree to record $115M deal",
-    "link": "https://www.reuters.com/sports/report-blue-jays-adrian-morejon-agree-record-115m-deal--flm-2026-11-28/",
-    "image": "",
-    "date": 1795906969000,
-    "titleSl": "Poročilo: Blue Jays in Adrian Morejon sta se dogovorila za rekordno pogodbo v višini 115 milijonov USD"
-   },
-   {
-    "title": "Kabayel makes quick work of Hysa to retain WBC heavyweight belt",
-    "link": "https://www.reuters.com/sports/kabayel-stops-injured-hysa-two-retain-wbc-heavyweight-belt-2026-11-28/",
-    "image": "https://cloudfront-us-east-2.images.arcpublishing.com/reuters/YJAECKBQYRKPFB7KKCHBV5N7ZY.jpg",
-    "date": 1795905891000,
-    "titleSl": "Kabayel je hitro opravil z Hysom in obdržal pas WBC v težki kategoriji"
    }
   ],
   "nyt": [
@@ -1319,67 +1319,67 @@
  },
  "sourceStatus": {
   "24ur": {
-   "checkedAt": "2026-11-29T01:16:24.771Z",
-   "success": true
-  },
-  "siol": {
-   "checkedAt": "2026-11-29T01:16:25.549Z",
+   "checkedAt": "2026-11-29T01:18:22.639Z",
    "success": true
   },
   "rtvslo": {
-   "checkedAt": "2026-11-29T01:16:25.868Z",
+   "checkedAt": "2026-11-29T01:18:23.817Z",
+   "success": true
+  },
+  "siol": {
+   "checkedAt": "2026-11-29T01:18:24.027Z",
    "success": true
   },
   "zurnal": {
-   "checkedAt": "2026-11-29T01:16:26.080Z",
+   "checkedAt": "2026-11-29T01:18:24.444Z",
    "success": true
   },
   "hop": {
-   "checkedAt": "2026-11-29T01:16:26.571Z",
+   "checkedAt": "2026-11-29T01:18:24.690Z",
    "success": true
   },
   "guardian": {
    "checkedAt": "2026-11-23T16:48:27.351Z",
    "success": false
   },
-  "nyt": {
-   "checkedAt": "2026-11-29T01:16:27.263Z",
-   "success": true
-  },
-  "reuters": {
-   "checkedAt": "2026-11-29T01:16:27.269Z",
-   "success": true
-  },
   "bbc": {
-   "checkedAt": "2026-11-29T01:16:27.305Z",
+   "checkedAt": "2026-11-29T01:18:25.031Z",
    "success": true
   },
   "aljazeera": {
-   "checkedAt": "2026-11-29T01:16:29.046Z",
+   "checkedAt": "2026-11-29T01:18:25.045Z",
    "success": true
   },
-  "krone": {
-   "checkedAt": "2026-11-29T01:16:29.788Z",
+  "nyt": {
+   "checkedAt": "2026-11-29T01:18:25.151Z",
+   "success": true
+  },
+  "reuters": {
+   "checkedAt": "2026-11-29T01:18:29.863Z",
    "success": true
   },
   "spiegel": {
-   "checkedAt": "2026-11-29T01:16:29.888Z",
+   "checkedAt": "2026-11-29T01:18:30.565Z",
    "success": true
   },
   "bild": {
-   "checkedAt": "2026-11-29T01:16:29.938Z",
+   "checkedAt": "2026-11-29T01:18:30.605Z",
    "success": true
   },
   "lemonde": {
-   "checkedAt": "2026-11-29T01:16:30.170Z",
+   "checkedAt": "2026-11-29T01:18:30.866Z",
    "success": true
   },
   "rainews": {
-   "checkedAt": "2026-11-29T01:16:30.296Z",
+   "checkedAt": "2026-11-29T01:18:31.007Z",
+   "success": true
+  },
+  "krone": {
+   "checkedAt": "2026-11-29T01:18:31.412Z",
    "success": true
   },
   "elpais": {
-   "checkedAt": "2026-11-29T01:16:31.803Z",
+   "checkedAt": "2026-11-29T01:18:32.772Z",
    "success": true
   }
  },
