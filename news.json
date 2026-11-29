@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T04:02:38.284Z",
+ "generatedAt": "2026-11-29T04:04:32.360Z",
  "sources": {
   "siol": [
    {
@@ -975,6 +975,13 @@
   ],
   "krone": [
    {
+    "title": "Bundesliga im Ticker - Sturm Graz gegen die WSG Tirol – ab 14.30 Uhr LIVE",
+    "link": "https://www.krone.at/4393096",
+    "image": "https://imgl.krone.at/scaled/4393098/vaa6939/full.jpg",
+    "date": 1795925031000,
+    "titleSl": "Bundesliga v Tickerju – Sturm Graz proti WSG Tirol – V ŽIVO od 14.30 ure"
+   },
+   {
     "title": "Deutsche Bundesliga - Freiburg gegen RB Leipzig ab 15.30 Uhr LIVE",
     "link": "https://www.krone.at/4392297",
     "image": "https://imgl.krone.at/scaled/4392298/v50cc5a/full.jpg",
@@ -1050,13 +1057,6 @@
     "image": "https://imgl.krone.at/scaled/4389449/v686bbb/full.jpg",
     "date": 1795906869000,
     "titleSl": "OGLAŠEVANJE – AK Tirolska: Nezgodno zavarovanje v nevarnosti"
-   },
-   {
-    "title": "Aus und vorbei - Union Berlin trennt sich von Trainer Lustrinelli!",
-    "link": "https://www.krone.at/4394748",
-    "image": "https://imgl.krone.at/scaled/4394749/vefd706/full.jpg",
-    "date": 1795904574000,
-    "titleSl": "Konec je – Union Berlin se je razšel s trenerjem Lustrinellijem!"
    }
   ],
   "rainews": [
@@ -1319,31 +1319,27 @@
  },
  "sourceStatus": {
   "24ur": {
-   "checkedAt": "2026-11-29T04:02:23.710Z",
-   "success": true
-  },
-  "rtvslo": {
-   "checkedAt": "2026-11-29T04:02:24.342Z",
-   "success": true
-  },
-  "zurnal": {
-   "checkedAt": "2026-11-29T04:02:24.782Z",
+   "checkedAt": "2026-11-29T04:04:23.745Z",
    "success": true
   },
   "siol": {
-   "checkedAt": "2026-11-29T04:02:24.809Z",
+   "checkedAt": "2026-11-29T04:04:24.702Z",
+   "success": true
+  },
+  "rtvslo": {
+   "checkedAt": "2026-11-29T04:04:24.743Z",
+   "success": true
+  },
+  "zurnal": {
+   "checkedAt": "2026-11-29T04:04:25.049Z",
    "success": true
   },
   "hop": {
-   "checkedAt": "2026-11-29T04:02:25.082Z",
+   "checkedAt": "2026-11-29T04:04:25.797Z",
    "success": true
   },
   "nyt": {
-   "checkedAt": "2026-11-29T04:02:25.346Z",
-   "success": true
-  },
-  "aljazeera": {
-   "checkedAt": "2026-11-29T04:02:25.413Z",
+   "checkedAt": "2026-11-29T04:04:26.083Z",
    "success": true
   },
   "guardian": {
@@ -1351,35 +1347,39 @@
    "success": false
   },
   "bbc": {
-   "checkedAt": "2026-11-29T04:02:25.611Z",
+   "checkedAt": "2026-11-29T04:04:26.191Z",
+   "success": true
+  },
+  "aljazeera": {
+   "checkedAt": "2026-11-29T04:04:26.270Z",
    "success": true
   },
   "reuters": {
-   "checkedAt": "2026-11-29T04:02:25.832Z",
+   "checkedAt": "2026-11-29T04:04:26.345Z",
    "success": true
   },
   "bild": {
-   "checkedAt": "2026-11-29T04:02:26.440Z",
-   "success": true
-  },
-  "lemonde": {
-   "checkedAt": "2026-11-29T04:02:26.833Z",
-   "success": true
-  },
-  "rainews": {
-   "checkedAt": "2026-11-29T04:02:26.869Z",
+   "checkedAt": "2026-11-29T04:04:26.772Z",
    "success": true
   },
   "spiegel": {
-   "checkedAt": "2026-11-29T04:02:28.529Z",
+   "checkedAt": "2026-11-29T04:04:27.074Z",
+   "success": true
+  },
+  "lemonde": {
+   "checkedAt": "2026-11-29T04:04:27.164Z",
+   "success": true
+  },
+  "rainews": {
+   "checkedAt": "2026-11-29T04:04:27.456Z",
    "success": true
   },
   "krone": {
-   "checkedAt": "2026-11-29T04:02:37.029Z",
+   "checkedAt": "2026-11-29T04:04:29.876Z",
    "success": true
   },
   "elpais": {
-   "checkedAt": "2026-11-29T04:02:38.283Z",
+   "checkedAt": "2026-11-29T04:04:32.359Z",
    "success": true
   }
  },
