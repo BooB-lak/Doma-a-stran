@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T04:18:34.860Z",
+ "generatedAt": "2026-11-29T04:20:45.015Z",
  "sources": {
   "siol": [
    {
@@ -376,13 +376,15 @@
     "title": "Bulls come back from 17 down to top Pacers for third straight win",
     "link": "https://www.reuters.com/sports/basketball/bulls-come-back-17-down-top-pacers-third-straight-win--flm-2026-11-29/",
     "image": "https://cloudfront-us-east-2.images.arcpublishing.com/reuters/XF76KFMGOJIR3BBY2D4JFIPEZA.jpg",
-    "date": 1795924974000
+    "date": 1795924974000,
+    "titleSl": "Bulls so se vrnili z 17 točkami zaostanka in premagali Pacers za tretjo zaporedno zmago"
    },
    {
     "title": "Rockets blow past depleted 76ers to maintain strong form",
     "link": "https://www.reuters.com/sports/basketball/rockets-blow-past-depleted-76ers-maintain-strong-form--flm-2026-11-29/",
     "image": "https://cloudfront-us-east-2.images.arcpublishing.com/reuters/PS6LOEDRZJLYPDZWOGTBA7BDPQ.jpg",
-    "date": 1795924915000
+    "date": 1795924915000,
+    "titleSl": "Rockets so premagali izčrpane 76ers in ohranili odlično formo"
    },
    {
     "title": "Somali American Uber driver who was assaulted in Minnesota dies from injuries",
@@ -890,7 +892,8 @@
     "title": "Er gewann einst sogar die Champions League - Mentale Probleme! Ex-Bundesliga-Star nimmt Auszeit",
     "link": "https://www.bild.de/sport/fussball/er-gewann-die-champions-league-mentale-probleme-ex-bundesliga-star-nimmt-auszeit-6b0b542f741a4ef94784be55",
     "image": "https://images.bild.de/6b0b542f741a4ef94784be55/99e57d30b1621bb74a7e46a9b89777b5,98551bd3?w=1280",
-    "date": 1795925716000
+    "date": 1795925716000,
+    "titleSl": "Nekoč je celo osvojil Ligo prvakov – težave z duševnim zdravjem! Nekdanji zvezdnik Bundeslige si vzame premor"
    },
    {
     "title": "Schalke-Trainer verschweigt eigene Fehler - Magic-Muslic hat ausgezaubert!",
@@ -972,6 +975,13 @@
   ],
   "krone": [
    {
+    "title": "Weltcup im Ticker - Skispringen der Herren in Ruka – ab 14.20 Uhr LIVE",
+    "link": "https://www.krone.at/4392384",
+    "image": "https://imgl.krone.at/scaled/3976116/v587797/full.jpg",
+    "date": 1795925944000,
+    "titleSl": "Svetovni pokal v živo – smučarski skoki moških v Ruki – od 14.20 ure V ŽIVO"
+   },
+   {
     "title": "Bundesliga im Ticker - SV Ried gegen den TSV Hartberg ab 14.30 Uhr LIVE",
     "link": "https://www.krone.at/4393106",
     "image": "https://imgl.krone.at/scaled/4393113/v5eaf06/full.jpg",
@@ -1047,13 +1057,6 @@
     "image": "https://imgl.krone.at/scaled/4354932/v3ff4a1/full.jpg",
     "date": 1795924802000,
     "titleSl": "Nemška Bundesliga – Dortmund proti Leverkusnu od 19.30 ure V ŽIVO"
-   },
-   {
-    "title": "Bundesliga im Ticker - Red Bull Salzburg gegen den LASK – ab 17 Uhr LIVE",
-    "link": "https://www.krone.at/4393078",
-    "image": "https://imgl.krone.at/scaled/4393081/v51cf03/full.jpg",
-    "date": 1795924490000,
-    "titleSl": "Bundesliga v živo – Red Bull Salzburg proti LASK-u – od 17. ure NAPOVEDI V ŽIVO"
    }
   ],
   "rainews": [
@@ -1316,67 +1319,67 @@
  },
  "sourceStatus": {
   "24ur": {
-   "checkedAt": "2026-11-29T04:18:27.956Z",
-   "success": true
-  },
-  "rtvslo": {
-   "checkedAt": "2026-11-29T04:18:28.922Z",
-   "success": true
-  },
-  "zurnal": {
-   "checkedAt": "2026-11-29T04:18:29.057Z",
+   "checkedAt": "2026-11-29T04:20:35.650Z",
    "success": true
   },
   "siol": {
-   "checkedAt": "2026-11-29T04:18:29.424Z",
+   "checkedAt": "2026-11-29T04:20:36.191Z",
+   "success": true
+  },
+  "rtvslo": {
+   "checkedAt": "2026-11-29T04:20:36.212Z",
+   "success": true
+  },
+  "zurnal": {
+   "checkedAt": "2026-11-29T04:20:36.448Z",
    "success": true
   },
   "hop": {
-   "checkedAt": "2026-11-29T04:18:30.003Z",
+   "checkedAt": "2026-11-29T04:20:37.039Z",
+   "success": true
+  },
+  "nyt": {
+   "checkedAt": "2026-11-29T04:20:37.287Z",
    "success": true
   },
   "guardian": {
    "checkedAt": "2026-11-23T16:48:27.351Z",
    "success": false
   },
-  "nyt": {
-   "checkedAt": "2026-11-29T04:18:30.193Z",
-   "success": true
-  },
   "aljazeera": {
-   "checkedAt": "2026-11-29T04:18:30.251Z",
+   "checkedAt": "2026-11-29T04:20:37.460Z",
    "success": true
   },
   "bbc": {
-   "checkedAt": "2026-11-29T04:18:30.289Z",
+   "checkedAt": "2026-11-29T04:20:37.480Z",
    "success": true
   },
   "reuters": {
-   "checkedAt": "2026-11-29T04:18:32.204Z",
-   "success": true
-  },
-  "lemonde": {
-   "checkedAt": "2026-11-29T04:18:32.361Z",
-   "success": true
-  },
-  "rainews": {
-   "checkedAt": "2026-11-29T04:18:32.582Z",
+   "checkedAt": "2026-11-29T04:20:41.087Z",
    "success": true
   },
   "spiegel": {
-   "checkedAt": "2026-11-29T04:18:32.698Z",
+   "checkedAt": "2026-11-29T04:20:41.625Z",
+   "success": true
+  },
+  "lemonde": {
+   "checkedAt": "2026-11-29T04:20:42.138Z",
+   "success": true
+  },
+  "rainews": {
+   "checkedAt": "2026-11-29T04:20:42.267Z",
    "success": true
   },
   "bild": {
-   "checkedAt": "2026-11-29T04:18:33.266Z",
+   "checkedAt": "2026-11-29T04:20:42.976Z",
    "success": true
   },
   "krone": {
-   "checkedAt": "2026-11-29T04:18:34.085Z",
+   "checkedAt": "2026-11-29T04:20:43.751Z",
    "success": true
   },
   "elpais": {
-   "checkedAt": "2026-11-29T04:18:34.859Z",
+   "checkedAt": "2026-11-29T04:20:45.014Z",
    "success": true
   }
  },
