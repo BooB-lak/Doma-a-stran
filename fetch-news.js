@@ -15,7 +15,7 @@
 const fs = require("fs");
 const path = require("path");
 const worldDays = require("./world-days.js");
-const { publicationDate, newest, hopPostsUrl, parseHopPosts, reutersSitemapUrl, reutersFeedUrls, reutersItems, reutersImageUrl, parseReutersSitemap } = require("./news-freshness.js");
+const { activityDate, officialLatestPage, parseTimeline, metadataDue, newsState, selectFeedItems, translationText, articleImageFromHtml, reutersSectionUrls, reutersImagesFromIndex, isArticleUrl, articleKey, uniqueStories, orderedItems, withKnownMetadata, parseHomepage, articleMetadata, publicationDate, newest, hopPostsUrl, parseHopPosts, reutersSitemapUrl, reutersFeedUrls, reutersItems, reutersImageUrl, parseReutersSitemap } = require("./news-freshness.js");
 
 const COUNT = 12;
 const FALLBACK_AGE = 24 * 60 * 60 * 1000;
@@ -122,6 +122,7 @@ const SOURCES = [
     translate: true,
     lang: "EN",
     feeds: [
+      "https://www.theguardian.com/tone/news/rss",
       "https://www.theguardian.com/world/rss",
       "https://www.theguardian.com/international/rss"
     ]
@@ -278,9 +279,11 @@ async function get(url, timeoutMs = 20000, asText = true) {
   try {
     const res = await fetch(url, {
       redirect: "follow",
+      cache: "no-store",
       signal: ctrl.signal,
       headers: {
         "User-Agent": UA,
+        "Cache-Control": "no-cache",
         Accept:
           "application/rss+xml, application/xml, text/xml, text/html, */*",
         "Accept-Language": "en-US,en;q=0.9,sl;q=0.8"
@@ -291,6 +294,34 @@ async function get(url, timeoutMs = 20000, asText = true) {
   } finally {
     clearTimeout(timer);
   }
+}
+
+async function getPublisherDocument(url, source, timeout = 12000) {
+  const checked = body => {
+    if (/\/rss(?:[?#]|$)/.test(url) && !/<(?:rss|feed|channel)\b/i.test(body)) throw new Error('Vir ni vrnil RSS vsebine');
+    return body;
+  };
+  try { return checked(await get(url, timeout)); }
+  catch (error) {
+    if (!['guardian', 'reuters'].includes(source.id)) throw error;
+    const target = absoluteUrl(url);
+    if (!target || new URL(target).hostname !== new URL(source.homepage).hostname) throw error;
+    for (const proxy of ['https://api.allorigins.win/raw?url=', 'https://api.codetabs.com/v1/proxy/?quest=']) {
+      try { return checked(await get(proxy + encodeURIComponent(target), 10000)); } catch {}
+    }
+    throw error;
+  }
+}
+
+async function enrichReutersSections(source, items) {
+  const sections = reutersSectionUrls(items);
+  if (!sections.length) return;
+  const results = await Promise.allSettled(sections.map(url => getPublisherDocument(url, source, 9000)));
+  const images = new Map();
+  for (const result of results) if (result.status === 'fulfilled') {
+    for (const [key, image] of reutersImagesFromIndex(result.value, source, decodeEntities)) images.set(key, image);
+  }
+  for (const item of items) if (!item.image && images.has(articleKey(item))) item.image = images.get(articleKey(item));
 }
 
 /* ---------------- iskanje slik ---------------- */
@@ -337,6 +368,8 @@ function imageFromItemBlock(block, base, preferLargest = false) {
 }
 
 function imageFromArticleHtml(html, base) {
+  const structured = articleImageFromHtml(html, base, decodeEntities);
+  if (structured || new URL(base).hostname.endsWith("reuters.com")) return structured;
   const patterns = [
     /<meta[^>]+property\s*=\s*["']og:image:secure_url["'][^>]+content\s*=\s*["']([^"']+)["']/i,
     /<meta[^>]+content\s*=\s*["']([^"']+)["'][^>]+property\s*=\s*["']og:image["']/i,
@@ -435,6 +468,9 @@ function parseFeed(xml, source) {
       title,
       link,
       image: imageFromItemBlock(block, link, source.id === "guardian"),
+      guid: tagText(block, ["guid", "id"]),
+      updatedAt: publicationDate(tagText(block, ["updated", "dc:modified", "dcterms:modified"])),
+      sourceDate: date,
       date
     });
   }
@@ -458,9 +494,9 @@ function readPreviousTranslations() {
     if (!fs.existsSync(target)) return map;
 
     const old = JSON.parse(fs.readFileSync(target, "utf8"));
-    for (const items of Object.values(old.sources || {})) {
+    for (const items of [...Object.values(old.sources || {}), ...Object.values(old.homepages || {})]) {
       for (const item of items) {
-        if (item && item.title && item.titleSl) {
+        if (item && item.title && translationText(item.title, item.titleSl)) {
           map.set(item.title, item.titleSl);
         }
       }
@@ -521,12 +557,12 @@ async function translateBatchDeepL(texts, sourceLang) {
   }
 }
 
-async function translateOne(text) {
+async function translateOne(text, lang = "EN") {
   /* 1) Google (neuraden naslov, brez kljuca) */
   try {
     const url =
       "https://translate.googleapis.com/translate_a/single" +
-      "?client=gtx&sl=auto&tl=sl&dt=t&q=" +
+      "?client=gtx&sl=" + encodeURIComponent(lang.toLowerCase()) + "&tl=sl&dt=t&q=" +
       encodeURIComponent(text);
     const raw = await get(url, 12000);
     const data = JSON.parse(raw);
@@ -535,20 +571,20 @@ async function translateOne(text) {
         .map(part => (part && part[0] ? part[0] : ""))
         .join("")
         .trim();
-      if (out) return out;
+      if (translationText(text, out)) return translationText(text, out);
     }
   } catch (_) {}
 
   /* 2) MyMemory (rezerva, prav tako brez kljuca) */
   try {
     const url =
-      "https://api.mymemory.translated.net/get?langpair=en|sl&q=" +
+      "https://api.mymemory.translated.net/get?langpair=" + encodeURIComponent(lang.toLowerCase() + "|sl") + "&q=" +
       encodeURIComponent(text);
     const raw = await get(url, 12000);
     const data = JSON.parse(raw);
     const out = data && data.responseData && data.responseData.translatedText;
-    if (out && !/MYMEMORY WARNING|QUERY LENGTH LIMIT/i.test(out)) {
-      return String(out).trim();
+    if (Number(data.responseStatus) === 200 && translationText(text, out)) {
+      return translationText(text, out);
     }
   } catch (_) {}
 
@@ -561,7 +597,8 @@ async function translateItems(source, items, cache) {
   /* Najprej iz pomnilnika - teh ni treba prevajati. */
   const todo = [];
   for (const item of items) {
-    const known = cache.get(item.title);
+    const known = translationText(item.title, cache.get(item.title)) || translationText(item.title, item.titleSl);
+    if (!known) delete item.titleSl;
     if (known) {
       item.titleSl = known;
       reused++;
@@ -582,7 +619,7 @@ async function translateItems(source, items, cache) {
       );
       if (out && out.length === todo.length) {
         todo.forEach((item, i) => {
-          const t = out[i];
+          const t = translationText(item.title, out[i]);
           if (t && t !== item.title) {
             item.titleSl = t;
             cache.set(item.title, t);
@@ -595,19 +632,16 @@ async function translateItems(source, items, cache) {
       console.log(`    DeepL ni uspel: ${err.message} - uporabljam rezervo`);
     }
 
-    /* 2) Kar je ostalo, prevedemo po enem prek Googla / MyMemory. */
-    for (const item of todo) {
-      if (item.titleSl) continue;
-
-      const translated = await translateOne(item.title);
-      if (translated && translated !== item.title) {
-        item.titleSl = translated;
-        cache.set(item.title, translated);
-        fresh++;
-        if (!via) via = " (Google)";
+    let next=0;
+    async function worker(){
+      while(next<todo.length){
+        const item=todo[next++];
+        if(item.titleSl) continue;
+        const translated=await translateOne(item.title,source.lang||"EN");
+        if(translated){item.titleSl=translated;cache.set(item.title,translated);fresh++;if(!via)via=" (Google / rezerva)";}
       }
-      await new Promise(r => setTimeout(r, 250));
     }
+    await Promise.all([worker(),worker(),worker()]);
   }
 
   const missing = items.filter(x => !x.titleSl).length;
@@ -897,16 +931,17 @@ function loadTriDni() {
 
 async function loadFeeds(source, feeds) {
   const results = await Promise.allSettled(feeds.map(async feed => {
-    let items = parseFeed(await get(feed), source);
+    let items = parseFeed(await getPublisherDocument(feed, source), source);
     if (source.id === "reuters") items = reutersItems(items);
     console.log(`  ${source.name}: ${newest(items, Date.now(), COUNT).length} objav iz ${feed}`);
     return items;
   }));
-  return results.flatMap((result, index) => {
+  const groups = results.map((result, index) => {
     if (result.status === "fulfilled") return result.value;
     console.log(`  ${source.name}: ${feeds[index]} -> ${result.reason.message}`);
     return [];
   });
+  return selectFeedItems(groups, Date.now(), COUNT);
 }
 
 async function loadReutersSource(source) {
@@ -942,7 +977,7 @@ async function loadSource(source) {
   if (items.length < COUNT || Date.now() - items[0].date > fallbackAge) {
     for (const feed of aggregators) {
       const fallback = await loadFeeds(source, [feed]);
-      items = newest([...items, ...fallback], Date.now(), COUNT);
+      items = selectFeedItems([items, fallback], Date.now(), COUNT);
       if (items.length === COUNT && Date.now() - items[0].date <= fallbackAge) break;
     }
   }
@@ -957,17 +992,23 @@ async function enrichImages(source, items) {
     ce pristane na Googlu, jo zavrne isRejectedImage. Prej sem te
     povezave preskakoval in Reuters je zato ostal brez slik.
   */
-  const missing = items.filter(x => !x.image);
+  if (source.id === "reuters") await enrichReutersSections(source, items);
+  const missing = items.filter(item=>metadataDue(item)).slice(0,COUNT);
   if (!missing.length) return;
 
   let i = 0;
   async function worker() {
     while (i < missing.length) {
       const item = missing[i++];
+      item.metadataAttemptedAt=Date.now();
       try {
-        const html = await get(item.link, 18000);
+        const html = await getPublisherDocument(item.link, source, 7000);
         const img = imageFromArticleHtml(html, item.link);
-        if (img) item.image = img;
+        if (img && !item.image) item.image = img;
+        const metadata = articleMetadata(html, item.link, decodeEntities);
+        if (metadata.canonicalUrl && isArticleUrl(metadata.canonicalUrl, source)) item.canonicalUrl = metadata.canonicalUrl;
+        if (metadata.date && metadata.date <= Date.now()+300000) { const sourceDate=item.sourceDate||item.date;item.date=metadata.date;item.publishedAt=metadata.date;if(!metadata.updatedAt&&sourceDate>metadata.date+60000)item.timelineAt=Math.max(item.timelineAt||0,sourceDate); }
+        if (metadata.updatedAt && metadata.updatedAt <= Date.now()+300000) item.updatedAt = metadata.updatedAt;
       } catch (_) {}
     }
   }
@@ -1042,7 +1083,52 @@ function readPreviousFile() {
   }
 }
 
-async function main() {
+async function collectSource(source, previousFile, translationCache, out) {
+  const now=Date.now();
+  const prior=previousFile?.sources?.[source.id]||[];
+  const known=[...prior,...(previousFile?.homepages?.[source.id]||[]),...(previousFile?.articleInfo?.[source.id]||[])];
+  const previousItems=newest(source.id==='reuters'?reutersItems(prior):prior,now,COUNT);
+  const latestPage=officialLatestPage(source,now);
+  const homeRequest=getPublisherDocument(source.homepage,source,12000);
+  const [feedResult,homeResult,listResult]=await Promise.allSettled([loadSource(source),homeRequest,latestPage===source.homepage?homeRequest:getPublisherDocument(latestPage,source,12000)]);
+  let feedItems=[],homepage=[],timeline=[];
+  if(feedResult.status==='fulfilled'){
+    feedItems=feedResult.value;await resolveGoogleLinks(feedItems);feedItems=withKnownMetadata(feedItems,known);
+  }else console.log('  '+source.name+': '+feedResult.reason.message);
+  if(homeResult.status==='fulfilled'){
+    homepage=parseHomepage(homeResult.value,source,decodeEntities,[...feedItems,...known]);
+    homepage=withKnownMetadata(homepage,parseTimeline(homeResult.value,source,decodeEntities,[...feedItems,...known],COUNT*2));
+  }
+  if(listResult.status==='fulfilled')timeline=parseTimeline(listResult.value,source,decodeEntities,[...feedItems,...known],source.id==='reuters'?COUNT*4:COUNT*2);
+  // Current publisher lists take headline priority; metadata lookups are capped per run.
+  const combined=uniqueStories([...timeline,...feedItems,...homepage]);
+  await enrichImages(source,combined);
+  if(!out.articleInfo)out.articleInfo={};
+  out.articleInfo[source.id]=uniqueStories([...combined,...known]).filter(item=>item.metadataAttemptedAt||item.publishedAt).slice(0,64);
+  timeline=withKnownMetadata(timeline,combined);
+  feedItems=withKnownMetadata(feedItems,combined);
+  homepage=orderedItems(withKnownMetadata(homepage,combined),Date.now(),COUNT);
+  const liveItems=newest(timeline,Date.now(),COUNT);
+  const feedSuccess=feedResult.status==='fulfilled';
+  const listSuccess=liveItems.length>0;
+  let latest=feedSuccess||listSuccess?selectFeedItems([liveItems,feedItems],Date.now(),COUNT):previousItems;
+  let success=feedSuccess||listSuccess;
+  const homeLatest=newest(homepage,Date.now(),COUNT);
+  if((!success||newsState(latest).stale)&&newsState(homeLatest).latestDate>newsState(latest).latestDate){latest=homeLatest;success=true;}
+  if(source.translate){
+    const titles=[...new Map([...latest,...homepage].map(item=>[item.title,item])).values()];
+    await translateItems(source,titles,translationCache);
+    for(const item of [...latest,...homepage]){const text=translationText(item.title,translationCache.get(item.title));if(text)item.titleSl=text;}
+  }
+  const finishedAt=new Date().toISOString(),health=newsState(latest);
+  const newestPublication=Math.max(0,...latest.map(item=>item.publishedAt||0));
+  out.homepages[source.id]=homepage;
+  out.sourceStatus[source.id]={checkedAt:success?finishedAt:previousFile?.sourceStatus?.[source.id]?.checkedAt||null,lastAttemptAt:finishedAt,success,stale:health.stale,latestPublishedAt:newestPublication?new Date(newestPublication).toISOString():null,latestActivityAt:health.latestDate?new Date(health.latestDate).toISOString():null,latestFrom:listSuccess?'official-list':feedSuccess?'rss':success?'homepage':'cache',feedSuccess,officialListSuccess:listSuccess,officialListUrl:latestPage,error:success?(health.stale?'Vir je vrnil stare objave.':null):String(feedResult.reason?.message||'Vir ni dosegljiv.'),homepageCheckedAt:homepage.length?finishedAt:null,homepageSuccess:homepage.length>0};
+  return [source.id,latest];
+}
+
+
+async function main(sources = SOURCES) {
   console.log("Zbiram novice ...\n");
 
   const previousFile = readPreviousFile();
@@ -1053,42 +1139,13 @@ async function main() {
     console.log(`(v pomnilniku ${translationCache.size} prevodov)\n`);
   }
 
-  const out = { generatedAt: "", sources: {}, sourceStatus: {} };
+  const out = { schemaVersion: 24, generatedAt: "", sources: {}, homepages: {}, sourceStatus: {} };
 
-  async function collect(source) {
-    const prior = previousFile?.sources?.[source.id] || [];
-    const previousItems = newest(source.id === "reuters" ? reutersItems(prior) : prior, Date.now(), COUNT);
-    try {
-      const fetched = await loadSource(source);
-      await resolveGoogleLinks(fetched);
-      const items = newest([...fetched, ...previousItems], Date.now(), COUNT);
-      const previousImages = new Map(previousItems
-        .filter(item => item.image && !isRejectedImage(item.image))
-        .map(item => [item.link, item.image]));
-      for (const item of items) {
-        if (!item.image) item.image = previousImages.get(item.link) || "";
-      }
-      await enrichImages(source, items);
-
-      if (source.translate) {
-        await translateItems(source, items, translationCache);
-      }
-
-      out.sourceStatus[source.id] = { checkedAt: new Date().toISOString(), success: true };
-      return [source.id, items];
-    } catch (err) {
-      console.log("  " + source.name + ": " + err.message);
-      out.sourceStatus[source.id] = {
-        checkedAt: previousFile?.sourceStatus?.[source.id]?.checkedAt || null,
-        success: false
-      };
-      return [source.id, previousItems];
-    }
-  }
+  const collect = source => collectSource(source, previousFile, translationCache, out);
 
   // Omejimo vzporednost, da posamezen počasen RSS ne zadrži vseh vrstic.
-  for (let index = 0; index < SOURCES.length; index += 5) {
-    const group = SOURCES.slice(index, index + 5);
+  for (let index = 0; index < sources.length; index += 5) {
+    const group = sources.slice(index, index + 5);
     Object.assign(out.sources, Object.fromEntries(await Promise.all(group.map(collect))));
   }
 
@@ -1115,7 +1172,9 @@ async function main() {
   console.log(`Na današnji dan: ${(out.onThisDay.items || []).length} zapisov`);
 }
 
-main().catch(err => {
+module.exports = { translateOne, translateItems, imageFromArticleHtml, enrichImages, getPublisherDocument, main, SOURCES, parseFeed, loadSource, collectSource, decodeEntities };
+if (require.main === module) main().catch(err => {
   console.error("Napaka:", err);
   process.exit(1);
 });
+
