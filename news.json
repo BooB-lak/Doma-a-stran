@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T02:04:29.438Z",
+ "generatedAt": "2026-11-29T02:06:31.027Z",
  "sources": {
   "siol": [
    {
@@ -1061,6 +1061,13 @@
   ],
   "rainews": [
    {
+    "title": "Cresce il fronte delle richieste di modifica: sanità e pensioni al centro delle critiche",
+    "link": "https://www.rainews.it/articoli/2026/11/cresce-il-fronte-delle-richieste-di-modifica-sanita-e-pensioni-al-centro-delle-critiche-5c82c366-71fe-448d-8571-11efe97906c2.html",
+    "image": "https://www.rainews.it/dl/img/2025/11/11/1762831253779_bilancio.jpg",
+    "date": 1795917420000,
+    "titleSl": "Število zahtev za spremembe narašča: zdravstvo in pokojnine so v središču kritik"
+   },
+   {
     "title": "Noemi Bocchi e il regalo di Totti: \"Un anello importante, ma nessuna proposta di matrimonio\"",
     "link": "https://www.rainews.it/video/2026/11/noemi-bocchi-e-il-regalo-di-totti-un-anello-importante-ma-nessuna-proposta-di-matrimonio-5ca1ed79-7f19-4290-b975-60b4b63475a1.html",
     "image": "https://www.rainews.it/dl/img/2026/11/29/1795907633129_.png",
@@ -1136,13 +1143,6 @@
     "image": "https://www.rainews.it/dl/components/img/tappo-rainews.png",
     "date": 1795912374000,
     "titleSl": "TG2 Mizar z dne 29. 11. 2026"
-   },
-   {
-    "title": "Treni nel caos tra giovedì 3 e venerdì 4 dicembre: scatta lo sciopero nazionale di 24 ore",
-    "link": "https://www.rainews.it/articoli/2026/11/treni-nel-caos-tra-giovedi-3-e-venerdi-4-dicembre-scatta-lo-sciopero-nazionale-di-24-ore-67fbf765-e750-4c38-8da1-55ba5481ea30.html",
-    "image": "https://www.rainews.it/dl/img/2025/12/12/1765543373761_rainewsbcdeffeada.jpg",
-    "date": 1795912260000,
-    "titleSl": "Vlaki v kaosu med četrtkom, 3. decembrom, in petkom, 4. decembrom: začela se je 24-urna nacionalna stavka"
    }
   ],
   "lemonde": [
@@ -1319,67 +1319,67 @@
  },
  "sourceStatus": {
   "24ur": {
-   "checkedAt": "2026-11-29T02:04:23.080Z",
-   "success": true
-  },
-  "rtvslo": {
-   "checkedAt": "2026-11-29T02:04:23.972Z",
-   "success": true
-  },
-  "zurnal": {
-   "checkedAt": "2026-11-29T02:04:24.094Z",
+   "checkedAt": "2026-11-29T02:06:24.157Z",
    "success": true
   },
   "siol": {
-   "checkedAt": "2026-11-29T02:04:24.188Z",
+   "checkedAt": "2026-11-29T02:06:25.160Z",
+   "success": true
+  },
+  "rtvslo": {
+   "checkedAt": "2026-11-29T02:06:25.303Z",
+   "success": true
+  },
+  "zurnal": {
+   "checkedAt": "2026-11-29T02:06:25.497Z",
    "success": true
   },
   "hop": {
-   "checkedAt": "2026-11-29T02:04:24.638Z",
+   "checkedAt": "2026-11-29T02:06:26.105Z",
    "success": true
   },
   "nyt": {
-   "checkedAt": "2026-11-29T02:04:25.003Z",
+   "checkedAt": "2026-11-29T02:06:26.398Z",
    "success": true
   },
   "guardian": {
    "checkedAt": "2026-11-23T16:48:27.351Z",
    "success": false
   },
-  "aljazeera": {
-   "checkedAt": "2026-11-29T02:04:25.104Z",
+  "bbc": {
+   "checkedAt": "2026-11-29T02:06:26.501Z",
    "success": true
   },
-  "bbc": {
-   "checkedAt": "2026-11-29T02:04:25.112Z",
+  "aljazeera": {
+   "checkedAt": "2026-11-29T02:06:26.551Z",
    "success": true
   },
   "reuters": {
-   "checkedAt": "2026-11-29T02:04:25.370Z",
-   "success": true
-  },
-  "spiegel": {
-   "checkedAt": "2026-11-29T02:04:25.865Z",
-   "success": true
-  },
-  "lemonde": {
-   "checkedAt": "2026-11-29T02:04:26.159Z",
-   "success": true
-  },
-  "rainews": {
-   "checkedAt": "2026-11-29T02:04:26.400Z",
-   "success": true
-  },
-  "krone": {
-   "checkedAt": "2026-11-29T02:04:26.495Z",
+   "checkedAt": "2026-11-29T02:06:26.663Z",
    "success": true
   },
   "bild": {
-   "checkedAt": "2026-11-29T02:04:27.797Z",
+   "checkedAt": "2026-11-29T02:06:27.063Z",
+   "success": true
+  },
+  "spiegel": {
+   "checkedAt": "2026-11-29T02:06:27.292Z",
+   "success": true
+  },
+  "lemonde": {
+   "checkedAt": "2026-11-29T02:06:27.480Z",
+   "success": true
+  },
+  "krone": {
+   "checkedAt": "2026-11-29T02:06:28.423Z",
+   "success": true
+  },
+  "rainews": {
+   "checkedAt": "2026-11-29T02:06:29.542Z",
    "success": true
   },
   "elpais": {
-   "checkedAt": "2026-11-29T02:04:29.438Z",
+   "checkedAt": "2026-11-29T02:06:31.026Z",
    "success": true
   }
  },
