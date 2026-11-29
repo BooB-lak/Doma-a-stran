@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T00:16:35.108Z",
+ "generatedAt": "2026-11-29T00:18:30.444Z",
  "sources": {
   "siol": [
    {
@@ -373,6 +373,20 @@
   ],
   "reuters": [
    {
+    "title": "Honduras bus crash kills at least 9 and injures 28 more",
+    "link": "https://www.reuters.com/world/americas/honduras-bus-crash-kills-least-9-injures-28-more-2026-11-29/",
+    "image": "",
+    "date": 1795910754000,
+    "titleSl": "V prometni nesreči avtobusa v Hondurasu je umrlo najmanj 9 oseb, 28 pa jih je bilo poškodovanih"
+   },
+   {
+    "title": "Spain heads to polls with far right in sight of power",
+    "link": "https://www.reuters.com/world/europe/spain-heads-polls-with-far-right-sight-power-2026-11-29/",
+    "image": "https://cloudfront-us-east-2.images.arcpublishing.com/reuters/6H6WEWBZ2NMBPBMSGFRUWQICTU.jpg",
+    "date": 1795910716000,
+    "titleSl": "Španija gre na volitve s skrajno desnico na vidiku oblasti"
+   },
+   {
     "title": "Ovalle double sends Mexico to World Cup and Los Angeles Olympics",
     "link": "https://www.reuters.com/sports/soccer/ovalle-double-sends-mexico-world-cup-los-angeles-olympics-2026-11-28/",
     "image": "https://cloudfront-us-east-2.images.arcpublishing.com/reuters/PNYX7I3HKNICZJOM7TRM2LTCTI.jpg",
@@ -441,20 +455,6 @@
     "image": "https://cloudfront-us-east-2.images.arcpublishing.com/reuters/SSJAYS4YLJLDTO3N6X3GT6VHKU.jpg",
     "date": 1795904436000,
     "titleSl": "Sosa je z zmago nad Estudiantesom Palmeirasu zagotovil četrti naslov v pokalu Libertadores"
-   },
-   {
-    "title": "Real Madrid suffer shock home defeat by Alaves as Bellingham sees red",
-    "link": "https://www.reuters.com/sports/soccer/real-madrids-unbeaten-home-record-ends-shock-defeat-by-alaves-2026-11-28/",
-    "image": "https://cloudfront-us-east-2.images.arcpublishing.com/reuters/64TS7M74CBKUPK7LW34TOJMTSE.jpg",
-    "date": 1795904377000,
-    "titleSl": "Real Madrid je doživel šokanten domači poraz proti Alavesu, Bellingham pa je prejel rdeči karton"
-   },
-   {
-    "title": "Orioles, OF Luis Robert Jr. agree to 1-year deal",
-    "link": "https://www.reuters.com/sports/orioles-luis-robert-jr-agree-1-year-deal--flm-2026-11-28/",
-    "image": "https://cloudfront-us-east-2.images.arcpublishing.com/reuters/BBLIFVFQQRNERKTL25TEZXHUSU.jpg",
-    "date": 1795903276000,
-    "titleSl": "Orioles in OF Luis Robert Jr. sta se dogovorila za enoletno pogodbo"
    }
   ],
   "nyt": [
@@ -1319,23 +1319,23 @@
  },
  "sourceStatus": {
   "24ur": {
-   "checkedAt": "2026-11-29T00:16:27.968Z",
-   "success": true
-  },
-  "siol": {
-   "checkedAt": "2026-11-29T00:16:28.630Z",
+   "checkedAt": "2026-11-29T00:18:22.180Z",
    "success": true
   },
   "rtvslo": {
-   "checkedAt": "2026-11-29T00:16:28.959Z",
+   "checkedAt": "2026-11-29T00:18:22.766Z",
+   "success": true
+  },
+  "siol": {
+   "checkedAt": "2026-11-29T00:18:22.774Z",
    "success": true
   },
   "zurnal": {
-   "checkedAt": "2026-11-29T00:16:29.196Z",
+   "checkedAt": "2026-11-29T00:18:22.995Z",
    "success": true
   },
   "hop": {
-   "checkedAt": "2026-11-29T00:16:29.554Z",
+   "checkedAt": "2026-11-29T00:18:23.566Z",
    "success": true
   },
   "guardian": {
@@ -1343,43 +1343,43 @@
    "success": false
   },
   "aljazeera": {
-   "checkedAt": "2026-11-29T00:16:30.130Z",
-   "success": true
-  },
-  "nyt": {
-   "checkedAt": "2026-11-29T00:16:30.150Z",
-   "success": true
-  },
-  "reuters": {
-   "checkedAt": "2026-11-29T00:16:30.315Z",
+   "checkedAt": "2026-11-29T00:18:23.967Z",
    "success": true
   },
   "bbc": {
-   "checkedAt": "2026-11-29T00:16:31.830Z",
+   "checkedAt": "2026-11-29T00:18:24.006Z",
    "success": true
   },
-  "bild": {
-   "checkedAt": "2026-11-29T00:16:32.252Z",
+  "nyt": {
+   "checkedAt": "2026-11-29T00:18:24.052Z",
    "success": true
   },
-  "krone": {
-   "checkedAt": "2026-11-29T00:16:32.268Z",
-   "success": true
-  },
-  "lemonde": {
-   "checkedAt": "2026-11-29T00:16:32.440Z",
-   "success": true
-  },
-  "rainews": {
-   "checkedAt": "2026-11-29T00:16:32.511Z",
+  "reuters": {
+   "checkedAt": "2026-11-29T00:18:27.296Z",
    "success": true
   },
   "spiegel": {
-   "checkedAt": "2026-11-29T00:16:33.452Z",
+   "checkedAt": "2026-11-29T00:18:27.837Z",
+   "success": true
+  },
+  "bild": {
+   "checkedAt": "2026-11-29T00:18:27.929Z",
+   "success": true
+  },
+  "lemonde": {
+   "checkedAt": "2026-11-29T00:18:28.239Z",
+   "success": true
+  },
+  "rainews": {
+   "checkedAt": "2026-11-29T00:18:28.626Z",
+   "success": true
+  },
+  "krone": {
+   "checkedAt": "2026-11-29T00:18:28.678Z",
    "success": true
   },
   "elpais": {
-   "checkedAt": "2026-11-29T00:16:34.902Z",
+   "checkedAt": "2026-11-29T00:18:30.343Z",
    "success": true
   }
  },
